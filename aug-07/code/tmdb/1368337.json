@@ -1,8 +1,7 @@
 {
-    "id": 1368337,
-    "details": {
+    "movie": {
         "adult": false,
-        "backdrop_path": "/sSIzzVhhLfgLKVBcAUv0X6cLYz9.jpg",
+        "backdrop_path": "/RMXG8myu1aGlNUsRjtxzmpdMK0.jpg",
         "belongs_to_collection": null,
         "budget": 250000000,
         "genres": [
@@ -70,8 +69,8 @@
         "tagline": "Defy the gods.",
         "title": "The Odyssey",
         "video": false,
-        "vote_average": 8.0,
-        "vote_count": 2330
+        "vote_average": 7.967,
+        "vote_count": 2317
     },
     "cast": [
         {
@@ -682,7 +681,7 @@
             "id": 1092405,
             "known_for_department": "Acting",
             "name": "Yannis Kokiasmenos",
-            "original_name": "\u0393\u03b9\u03ac\u03bd\u03bd\u03b7\u03c2 \u039a\u03bf\u03ba\u03b9\u03b1\u03c3\u03bc\u03ad\u03bd\u03bf\u03c2",
+            "original_name": "Γιάννης Κοκιασμένος",
             "popularity": 1.1381,
             "profile_path": "/xUASnaMbiW9qFO7MPj2pJyJkDSI.jpg",
             "cast_id": 245,
@@ -1071,8 +1070,8 @@
             "gender": 2,
             "id": 928158,
             "known_for_department": "Sound",
-            "name": "Ludwig G\u00f6ransson",
-            "original_name": "Ludwig G\u00f6ransson",
+            "name": "Ludwig Göransson",
+            "original_name": "Ludwig Göransson",
             "popularity": 1.7296,
             "profile_path": "/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg",
             "credit_id": "6773987cfbe3722a98617ec2",
@@ -1500,8 +1499,8 @@
             "gender": 2,
             "id": 2423287,
             "known_for_department": "Crew",
-            "name": "Eduardo Gago Mu\u00f1oz",
-            "original_name": "Eduardo Gago Mu\u00f1oz",
+            "name": "Eduardo Gago Muñoz",
+            "original_name": "Eduardo Gago Muñoz",
             "popularity": 0.777,
             "profile_path": "/r9DaaOfiACoUX7Ezs63K8DZrpHI.jpg",
             "credit_id": "6a5bacf7a629318add8afd9e",
@@ -1799,8 +1798,8 @@
             "gender": 1,
             "id": 5476755,
             "known_for_department": "Sound",
-            "name": "Amal\u00eda Sif Jessen",
-            "original_name": "Amal\u00eda Sif Jessen",
+            "name": "Amalía Sif Jessen",
+            "original_name": "Amalía Sif Jessen",
             "popularity": 0.3143,
             "profile_path": null,
             "credit_id": "6a5f4ed926dc31b88fc0d034",
@@ -1838,8 +1837,8 @@
             "gender": 2,
             "id": 928158,
             "known_for_department": "Sound",
-            "name": "Ludwig G\u00f6ransson",
-            "original_name": "Ludwig G\u00f6ransson",
+            "name": "Ludwig Göransson",
+            "original_name": "Ludwig Göransson",
             "popularity": 1.7296,
             "profile_path": "/3phYwmonUBcDXZ1DY5kHYjYYoor.jpg",
             "credit_id": "6a6067dcf25cb1724ea3f514",
@@ -1968,8 +1967,8 @@
             "gender": 0,
             "id": 5262980,
             "known_for_department": "Costume & Make-Up",
-            "name": "Sigurbj\u00f6rg Stef\u00e1nsd\u00f3ttir",
-            "original_name": "Sigurbj\u00f6rg Stef\u00e1nsd\u00f3ttir",
+            "name": "Sigurbjörg Stefánsdóttir",
+            "original_name": "Sigurbjörg Stefánsdóttir",
             "popularity": 0.2979,
             "profile_path": null,
             "credit_id": "6a6068e3847d778a55b8f123",
@@ -1981,8 +1980,8 @@
             "gender": 1,
             "id": 2354363,
             "known_for_department": "Costume & Make-Up",
-            "name": "Rebekka J\u00f3nsd\u00f3ttir",
-            "original_name": "Rebekka J\u00f3nsd\u00f3ttir",
+            "name": "Rebekka Jónsdóttir",
+            "original_name": "Rebekka Jónsdóttir",
             "popularity": 0.2517,
             "profile_path": null,
             "credit_id": "6a6068ebc5fa276701b8f043",
@@ -2020,8 +2019,8 @@
             "gender": 2,
             "id": 1666174,
             "known_for_department": "Visual Effects",
-            "name": "Hj\u00f6rtur Gr\u00e9tarsson",
-            "original_name": "Hj\u00f6rtur Gr\u00e9tarsson",
+            "name": "Hjörtur Grétarsson",
+            "original_name": "Hjörtur Grétarsson",
             "popularity": 0.3534,
             "profile_path": null,
             "credit_id": "6a60697a1b17f7577ec34ab5",
@@ -2047,7 +2046,7 @@
             "id": 1730826,
             "known_for_department": "Editing",
             "name": "Kostas Raftopoulos",
-            "original_name": "\u039a\u03ce\u03c3\u03c4\u03b1\u03c2 \u03a1\u03b1\u03c5\u03c4\u03cc\u03c0\u03bf\u03c5\u03bb\u03bf\u03c2",
+            "original_name": "Κώστας Ραυτόπουλος",
             "popularity": 0.3786,
             "profile_path": null,
             "credit_id": "6a606999fa46de0204c1f3ee",
@@ -2378,8 +2377,8 @@
             "release_date": "2004-11-21",
             "softcore": false,
             "video": false,
-            "vote_average": 5.958,
-            "vote_count": 3565
+            "vote_average": 5.957,
+            "vote_count": 3564
         },
         {
             "adult": false,
@@ -2598,7 +2597,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 6.466,
-            "vote_count": 6576
+            "vote_count": 6575
         },
         {
             "adult": false,

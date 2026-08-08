@@ -1,6 +1,5 @@
 {
-    "id": 634649,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
         "belongs_to_collection": {
@@ -82,7 +81,7 @@
         "title": "Spider-Man: No Way Home",
         "video": false,
         "vote_average": 7.937,
-        "vote_count": 22517
+        "vote_count": 22512
     },
     "cast": [
         {
@@ -846,8 +845,8 @@
             "gender": 2,
             "id": 2627590,
             "known_for_department": "Acting",
-            "name": "Cristo Fern\u00e1ndez",
-            "original_name": "Cristo Fern\u00e1ndez",
+            "name": "Cristo Fernández",
+            "original_name": "Cristo Fernández",
             "popularity": 1.8569,
             "profile_path": "/irx5BVVLSQWY9m5NrhqyxPekwIY.jpg",
             "cast_id": 172,
@@ -972,26 +971,13 @@
         {
             "adult": false,
             "gender": 0,
-            "id": 3444371,
-            "known_for_department": "Art",
-            "name": "Ali Safdari",
-            "original_name": "Ali Safdari",
-            "popularity": 0.2546,
-            "profile_path": null,
-            "credit_id": "6219fd9792e55b0041f1f695",
-            "department": "Art",
-            "job": "Art Direction"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 3165992,
+            "id": 2441330,
             "known_for_department": "Costume & Make-Up",
-            "name": "Ellen Arden",
-            "original_name": "Ellen Arden",
-            "popularity": 0.4026,
+            "name": "Bridgit Crider",
+            "original_name": "Bridgit Crider",
+            "popularity": 0.356,
             "profile_path": null,
-            "credit_id": "6219fe437b7b4d006c86cc40",
+            "credit_id": "6219fece19ab59004298dc84",
             "department": "Costume & Make-Up",
             "job": "Key Makeup Artist"
         },
@@ -1007,32 +993,6 @@
             "credit_id": "6219fe8a0e597b006924c955",
             "department": "Costume & Make-Up",
             "job": "Key Makeup Artist"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 2441330,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Bridgit Crider",
-            "original_name": "Bridgit Crider",
-            "popularity": 0.356,
-            "profile_path": null,
-            "credit_id": "6219fece19ab59004298dc84",
-            "department": "Costume & Make-Up",
-            "job": "Key Makeup Artist"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 3066573,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Lane Friedman",
-            "original_name": "Lane Friedman",
-            "popularity": 0.4712,
-            "profile_path": null,
-            "credit_id": "6219ff667b7b4d004278c960",
-            "department": "Costume & Make-Up",
-            "job": "Hair Department Head"
         },
         {
             "adult": false,
@@ -1062,6 +1022,19 @@
         },
         {
             "adult": false,
+            "gender": 1,
+            "id": 1412767,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Yeşim \"Shimmy\" Osman",
+            "original_name": "Yeşim \"Shimmy\" Osman",
+            "popularity": 0.489,
+            "profile_path": null,
+            "credit_id": "621a014379a1c30043fe0e48",
+            "department": "Costume & Make-Up",
+            "job": "Hairstylist"
+        },
+        {
+            "adult": false,
             "gender": 2,
             "id": 1971547,
             "known_for_department": "Costume & Make-Up",
@@ -1075,42 +1048,16 @@
         },
         {
             "adult": false,
-            "gender": 0,
-            "id": 3444384,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Shuayb Naimo",
-            "original_name": "Shuayb Naimo",
-            "popularity": 0.2907,
-            "profile_path": null,
-            "credit_id": "621a00fba8858700421d86d9",
-            "department": "Costume & Make-Up",
-            "job": "Makeup Artist"
-        },
-        {
-            "adult": false,
             "gender": 1,
-            "id": 1412767,
+            "id": 3165992,
             "known_for_department": "Costume & Make-Up",
-            "name": "Ye\u015fim \"Shimmy\" Osman",
-            "original_name": "Ye\u015fim \"Shimmy\" Osman",
-            "popularity": 0.489,
+            "name": "Ellen Arden",
+            "original_name": "Ellen Arden",
+            "popularity": 0.4026,
             "profile_path": null,
-            "credit_id": "621a014379a1c30043fe0e48",
+            "credit_id": "6219fe437b7b4d006c86cc40",
             "department": "Costume & Make-Up",
-            "job": "Hairstylist"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 1427498,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Rachael Speke",
-            "original_name": "Rachael Speke",
-            "popularity": 0.408,
-            "profile_path": null,
-            "credit_id": "621a02b6dd926a001b3a2e14",
-            "department": "Costume & Make-Up",
-            "job": "Hairstylist"
+            "job": "Key Makeup Artist"
         },
         {
             "adult": false,
@@ -1128,6 +1075,58 @@
         {
             "adult": false,
             "gender": 1,
+            "id": 1427498,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Rachael Speke",
+            "original_name": "Rachael Speke",
+            "popularity": 0.408,
+            "profile_path": null,
+            "credit_id": "621a02b6dd926a001b3a2e14",
+            "department": "Costume & Make-Up",
+            "job": "Hairstylist"
+        },
+        {
+            "adult": false,
+            "gender": 1,
+            "id": 3066573,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Lane Friedman",
+            "original_name": "Lane Friedman",
+            "popularity": 0.4712,
+            "profile_path": null,
+            "credit_id": "6219ff667b7b4d004278c960",
+            "department": "Costume & Make-Up",
+            "job": "Hair Department Head"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 3444384,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Shuayb Naimo",
+            "original_name": "Shuayb Naimo",
+            "popularity": 0.2907,
+            "profile_path": null,
+            "credit_id": "621a00fba8858700421d86d9",
+            "department": "Costume & Make-Up",
+            "job": "Makeup Artist"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 3444371,
+            "known_for_department": "Art",
+            "name": "Ali Safdari",
+            "original_name": "Ali Safdari",
+            "popularity": 0.2546,
+            "profile_path": null,
+            "credit_id": "6219fd9792e55b0041f1f695",
+            "department": "Art",
+            "job": "Art Direction"
+        },
+        {
+            "adult": false,
+            "gender": 1,
             "id": 3462666,
             "known_for_department": "Production",
             "name": "Emily Fong",
@@ -1140,19 +1139,6 @@
         },
         {
             "adult": false,
-            "gender": 2,
-            "id": 57027,
-            "known_for_department": "Production",
-            "name": "Louis D'Esposito",
-            "original_name": "Louis D'Esposito",
-            "popularity": 3.0381,
-            "profile_path": "/ewtzT2ZMIX2DNyGUUkHLn36fjgF.jpg",
-            "credit_id": "612452e63a9650005c37018e",
-            "department": "Production",
-            "job": "Executive Producer"
-        },
-        {
-            "adult": false,
             "gender": 1,
             "id": 113674,
             "known_for_department": "Production",
@@ -1161,19 +1147,6 @@
             "popularity": 1.2,
             "profile_path": "/xF7Qe1tqgk9KtY8kThKHBWhMqxc.jpg",
             "credit_id": "612452f1db4ed60045590aa1",
-            "department": "Production",
-            "job": "Executive Producer"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 59834,
-            "known_for_department": "Production",
-            "name": "JoAnn Perritano",
-            "original_name": "JoAnn Perritano",
-            "popularity": 0.6225,
-            "profile_path": null,
-            "credit_id": "612452fd66ae4d005b58ad0d",
             "department": "Production",
             "job": "Executive Producer"
         },
@@ -1192,14 +1165,27 @@
         },
         {
             "adult": false,
-            "gender": 2,
-            "id": 7626,
+            "gender": 1,
+            "id": 59834,
             "known_for_department": "Production",
-            "name": "Avi Arad",
-            "original_name": "Avi Arad",
-            "popularity": 1.5679,
-            "profile_path": "/cxmqw0anGfxC7RwUNQj3EwhX9pP.jpg",
-            "credit_id": "61245317eb09320045a3d21d",
+            "name": "JoAnn Perritano",
+            "original_name": "JoAnn Perritano",
+            "popularity": 0.6225,
+            "profile_path": null,
+            "credit_id": "612452fd66ae4d005b58ad0d",
+            "department": "Production",
+            "job": "Executive Producer"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 57027,
+            "known_for_department": "Production",
+            "name": "Louis D'Esposito",
+            "original_name": "Louis D'Esposito",
+            "popularity": 3.0381,
+            "profile_path": "/ewtzT2ZMIX2DNyGUUkHLn36fjgF.jpg",
+            "credit_id": "612452e63a9650005c37018e",
             "department": "Production",
             "job": "Executive Producer"
         },
@@ -1218,6 +1204,19 @@
         },
         {
             "adult": false,
+            "gender": 2,
+            "id": 7626,
+            "known_for_department": "Production",
+            "name": "Avi Arad",
+            "original_name": "Avi Arad",
+            "popularity": 1.5679,
+            "profile_path": "/cxmqw0anGfxC7RwUNQj3EwhX9pP.jpg",
+            "credit_id": "61245317eb09320045a3d21d",
+            "department": "Production",
+            "job": "Executive Producer"
+        },
+        {
+            "adult": false,
             "gender": 1,
             "id": 1463296,
             "known_for_department": "Art",
@@ -1226,19 +1225,6 @@
             "popularity": 0.3382,
             "profile_path": null,
             "credit_id": "6126ee4faaf897009475154b",
-            "department": "Art",
-            "job": "Art Direction"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 1741033,
-            "known_for_department": "Art",
-            "name": "Frances Lynn Lebar",
-            "original_name": "Frances Lynn Lebar",
-            "popularity": 0.3373,
-            "profile_path": null,
-            "credit_id": "6126ee59f29d660065323a6a",
             "department": "Art",
             "job": "Art Direction"
         },
@@ -1297,6 +1283,19 @@
         {
             "adult": false,
             "gender": 0,
+            "id": 2189751,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Carla Wallace",
+            "original_name": "Carla Wallace",
+            "popularity": 0.4646,
+            "profile_path": null,
+            "credit_id": "6126eeb52dffd8008b651db1",
+            "department": "Costume & Make-Up",
+            "job": "Makeup Artist"
+        },
+        {
+            "adult": false,
+            "gender": 0,
             "id": 3212601,
             "known_for_department": "Costume & Make-Up",
             "name": "Yvonne Eagle",
@@ -1310,15 +1309,15 @@
         {
             "adult": false,
             "gender": 0,
-            "id": 2189751,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Carla Wallace",
-            "original_name": "Carla Wallace",
-            "popularity": 0.4646,
+            "id": 1741033,
+            "known_for_department": "Art",
+            "name": "Frances Lynn Lebar",
+            "original_name": "Frances Lynn Lebar",
+            "popularity": 0.3373,
             "profile_path": null,
-            "credit_id": "6126eeb52dffd8008b651db1",
-            "department": "Costume & Make-Up",
-            "job": "Makeup Artist"
+            "credit_id": "6126ee59f29d660065323a6a",
+            "department": "Art",
+            "job": "Art Direction"
         },
         {
             "adult": false,
@@ -1401,13 +1400,13 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 1382000,
-            "known_for_department": "Writing",
-            "name": "Brian Michael Bendis",
-            "original_name": "Brian Michael Bendis",
-            "popularity": 0.8372,
-            "profile_path": "/hPafqzHFJ69Pc1rGq7oXGylcfUV.jpg",
-            "credit_id": "6303213821118f0080a0b60f",
+            "id": 2647893,
+            "known_for_department": "Crew",
+            "name": "Dan Slott",
+            "original_name": "Dan Slott",
+            "popularity": 0.3983,
+            "profile_path": "/AphtKHHp9Nn8G9p3nSvfmidBUTQ.jpg",
+            "credit_id": "630321fedfe31d008010c91f",
             "department": "Crew",
             "job": "Thanks"
         },
@@ -1426,6 +1425,45 @@
         },
         {
             "adult": false,
+            "gender": 1,
+            "id": 3672686,
+            "known_for_department": "Crew",
+            "name": "Sara Pichelli",
+            "original_name": "Sara Pichelli",
+            "popularity": 0.3938,
+            "profile_path": "/nGThOc0uBw67NvCRszP2Pw6Xvnv.jpg",
+            "credit_id": "630321ca5f4b73007faac99b",
+            "department": "Crew",
+            "job": "Thanks"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 18877,
+            "known_for_department": "Writing",
+            "name": "Don Heck",
+            "original_name": "Don Heck",
+            "popularity": 0.8929,
+            "profile_path": "/i6LYusY0feetOUeyUx4eftNCmpt.jpg",
+            "credit_id": "630321b04fd141007fc52f25",
+            "department": "Crew",
+            "job": "Thanks"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 128988,
+            "known_for_department": "Writing",
+            "name": "John Romita Jr.",
+            "original_name": "John Romita Jr.",
+            "popularity": 0.7869,
+            "profile_path": "/AjmWmwnDO8HPtWUYqQe8d9eFlWe.jpg",
+            "credit_id": "630321f5097c49009110ccdd",
+            "department": "Crew",
+            "job": "Thanks"
+        },
+        {
+            "adult": false,
             "gender": 2,
             "id": 3611385,
             "known_for_department": "Crew",
@@ -1434,6 +1472,45 @@
             "popularity": 0.3482,
             "profile_path": null,
             "credit_id": "630321545f4b73007faac977",
+            "department": "Crew",
+            "job": "Thanks"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 3672687,
+            "known_for_department": "Crew",
+            "name": "Paolo Rivera",
+            "original_name": "Paolo Rivera",
+            "popularity": 0.3516,
+            "profile_path": null,
+            "credit_id": "630321e67ad08c007d48f93c",
+            "department": "Crew",
+            "job": "Thanks"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1770815,
+            "known_for_department": "Writing",
+            "name": "Bill Everett",
+            "original_name": "Bill Everett",
+            "popularity": 0.4746,
+            "profile_path": "/diBcPg2z5T3L7kIWoJzABFTwPik.jpg",
+            "credit_id": "630321a7dfe31d007b82cd1d",
+            "department": "Crew",
+            "job": "Thanks"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 105644,
+            "known_for_department": "Writing",
+            "name": "Dwayne McDuffie",
+            "original_name": "Dwayne McDuffie",
+            "popularity": 0.9771,
+            "profile_path": "/g72XJpetIstOArmmDKq5pHjfPTy.jpg",
+            "credit_id": "630321b97d41aa0079be1797",
             "department": "Crew",
             "job": "Thanks"
         },
@@ -1466,58 +1543,6 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 1770815,
-            "known_for_department": "Writing",
-            "name": "Bill Everett",
-            "original_name": "Bill Everett",
-            "popularity": 0.4746,
-            "profile_path": "/diBcPg2z5T3L7kIWoJzABFTwPik.jpg",
-            "credit_id": "630321a7dfe31d007b82cd1d",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 18877,
-            "known_for_department": "Writing",
-            "name": "Don Heck",
-            "original_name": "Don Heck",
-            "popularity": 0.8929,
-            "profile_path": "/i6LYusY0feetOUeyUx4eftNCmpt.jpg",
-            "credit_id": "630321b04fd141007fc52f25",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 105644,
-            "known_for_department": "Writing",
-            "name": "Dwayne McDuffie",
-            "original_name": "Dwayne McDuffie",
-            "popularity": 0.9771,
-            "profile_path": "/g72XJpetIstOArmmDKq5pHjfPTy.jpg",
-            "credit_id": "630321b97d41aa0079be1797",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 3672686,
-            "known_for_department": "Crew",
-            "name": "Sara Pichelli",
-            "original_name": "Sara Pichelli",
-            "popularity": 0.3938,
-            "profile_path": "/nGThOc0uBw67NvCRszP2Pw6Xvnv.jpg",
-            "credit_id": "630321ca5f4b73007faac99b",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 2,
             "id": 1187909,
             "known_for_department": "Production",
             "name": "Joe Quesada",
@@ -1525,45 +1550,6 @@
             "popularity": 1.0333,
             "profile_path": "/lXvr9yj4OpPDLojusbKYowp9zZX.jpg",
             "credit_id": "630321d37ad08c007d48f92f",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 3672687,
-            "known_for_department": "Crew",
-            "name": "Paolo Rivera",
-            "original_name": "Paolo Rivera",
-            "popularity": 0.3516,
-            "profile_path": null,
-            "credit_id": "630321e67ad08c007d48f93c",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 128988,
-            "known_for_department": "Writing",
-            "name": "John Romita Jr.",
-            "original_name": "John Romita Jr.",
-            "popularity": 0.7869,
-            "profile_path": "/AjmWmwnDO8HPtWUYqQe8d9eFlWe.jpg",
-            "credit_id": "630321f5097c49009110ccdd",
-            "department": "Crew",
-            "job": "Thanks"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 2647893,
-            "known_for_department": "Crew",
-            "name": "Dan Slott",
-            "original_name": "Dan Slott",
-            "popularity": 0.3983,
-            "profile_path": "/AphtKHHp9Nn8G9p3nSvfmidBUTQ.jpg",
-            "credit_id": "630321fedfe31d008010c91f",
             "department": "Crew",
             "job": "Thanks"
         },
@@ -1582,29 +1568,16 @@
         },
         {
             "adult": false,
-            "gender": 0,
-            "id": 3299654,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Sheika Daley",
-            "original_name": "Sheika Daley",
-            "popularity": 0.2819,
-            "profile_path": null,
-            "credit_id": "6186e8d7f8aee80091eea173",
-            "department": "Costume & Make-Up",
-            "job": "Makeup Artist"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 2275985,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Shawn Janifer",
-            "original_name": "Shawn Janifer",
-            "popularity": 0.4477,
-            "profile_path": null,
-            "credit_id": "6186e8e8c5c1ef0061ee3782",
-            "department": "Costume & Make-Up",
-            "job": "Makeup Artist"
+            "gender": 2,
+            "id": 1382000,
+            "known_for_department": "Writing",
+            "name": "Brian Michael Bendis",
+            "original_name": "Brian Michael Bendis",
+            "popularity": 0.8372,
+            "profile_path": "/hPafqzHFJ69Pc1rGq7oXGylcfUV.jpg",
+            "credit_id": "6303213821118f0080a0b60f",
+            "department": "Crew",
+            "job": "Thanks"
         },
         {
             "adult": false,
@@ -1618,71 +1591,6 @@
             "credit_id": "6186e8ffd388ae008a13c9c4",
             "department": "Costume & Make-Up",
             "job": "Makeup Artist"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 1842138,
-            "known_for_department": "Art",
-            "name": "Patrick Dunn-Baker",
-            "original_name": "Patrick Dunn-Baker",
-            "popularity": 0.5757,
-            "profile_path": null,
-            "credit_id": "6186e94bd48cee0024f11ee7",
-            "department": "Art",
-            "job": "Set Designer"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 2483629,
-            "known_for_department": "Art",
-            "name": "Sally Ledger",
-            "original_name": "Sally Ledger",
-            "popularity": 0.2256,
-            "profile_path": null,
-            "credit_id": "6186e95c63a6950045cf82bc",
-            "department": "Art",
-            "job": "Assistant Art Director"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 2028806,
-            "known_for_department": "Art",
-            "name": "Kristen Jenkins",
-            "original_name": "Kristen Jenkins",
-            "popularity": 0.3648,
-            "profile_path": null,
-            "credit_id": "6186e979d48cee0024f11f8b",
-            "department": "Art",
-            "job": "Set Designer"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 1400555,
-            "known_for_department": "Art",
-            "name": "George Lee",
-            "original_name": "George Lee",
-            "popularity": 0.542,
-            "profile_path": null,
-            "credit_id": "6186e990d388ae0043fe914d",
-            "department": "Art",
-            "job": "Set Designer"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 1352962,
-            "known_for_department": "Art",
-            "name": "Tammy S. Lee",
-            "original_name": "Tammy S. Lee",
-            "popularity": 0.4885,
-            "profile_path": null,
-            "credit_id": "6186e99bcb6db5002c31f8a2",
-            "department": "Art",
-            "job": "Set Designer"
         },
         {
             "adult": false,
@@ -1700,13 +1608,13 @@
         {
             "adult": false,
             "gender": 0,
-            "id": 3078266,
+            "id": 1842138,
             "known_for_department": "Art",
-            "name": "Nicanor Mendoza III",
-            "original_name": "Nicanor Mendoza III",
-            "popularity": 0.2636,
+            "name": "Patrick Dunn-Baker",
+            "original_name": "Patrick Dunn-Baker",
+            "popularity": 0.5757,
             "profile_path": null,
-            "credit_id": "6186e9b9a313b80042d4389d",
+            "credit_id": "6186e94bd48cee0024f11ee7",
             "department": "Art",
             "job": "Set Designer"
         },
@@ -1726,13 +1634,65 @@
         {
             "adult": false,
             "gender": 0,
-            "id": 1842147,
-            "known_for_department": "Art",
-            "name": "Chris Sanford",
-            "original_name": "Chris Sanford",
-            "popularity": 0.4092,
+            "id": 2264331,
+            "known_for_department": "Sound",
+            "name": "Sam Fan",
+            "original_name": "Sam Fan",
+            "popularity": 0.4389,
             "profile_path": null,
-            "credit_id": "6186e9d40752880063cd5b30",
+            "credit_id": "6186ea2ed388ae00612e36f5",
+            "department": "Sound",
+            "job": "Sound Effects Editor"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 2275985,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Shawn Janifer",
+            "original_name": "Shawn Janifer",
+            "popularity": 0.4477,
+            "profile_path": null,
+            "credit_id": "6186e8e8c5c1ef0061ee3782",
+            "department": "Costume & Make-Up",
+            "job": "Makeup Artist"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 3078266,
+            "known_for_department": "Art",
+            "name": "Nicanor Mendoza III",
+            "original_name": "Nicanor Mendoza III",
+            "popularity": 0.2636,
+            "profile_path": null,
+            "credit_id": "6186e9b9a313b80042d4389d",
+            "department": "Art",
+            "job": "Set Designer"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 2483629,
+            "known_for_department": "Art",
+            "name": "Sally Ledger",
+            "original_name": "Sally Ledger",
+            "popularity": 0.2256,
+            "profile_path": null,
+            "credit_id": "6186e95c63a6950045cf82bc",
+            "department": "Art",
+            "job": "Assistant Art Director"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 1352962,
+            "known_for_department": "Art",
+            "name": "Tammy S. Lee",
+            "original_name": "Tammy S. Lee",
+            "popularity": 0.4885,
+            "profile_path": null,
+            "credit_id": "6186e99bcb6db5002c31f8a2",
             "department": "Art",
             "job": "Set Designer"
         },
@@ -1751,6 +1711,32 @@
         },
         {
             "adult": false,
+            "gender": 0,
+            "id": 3299654,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Sheika Daley",
+            "original_name": "Sheika Daley",
+            "popularity": 0.2819,
+            "profile_path": null,
+            "credit_id": "6186e8d7f8aee80091eea173",
+            "department": "Costume & Make-Up",
+            "job": "Makeup Artist"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1400555,
+            "known_for_department": "Art",
+            "name": "George Lee",
+            "original_name": "George Lee",
+            "popularity": 0.542,
+            "profile_path": null,
+            "credit_id": "6186e990d388ae0043fe914d",
+            "department": "Art",
+            "job": "Set Designer"
+        },
+        {
+            "adult": false,
             "gender": 2,
             "id": 222362,
             "known_for_department": "Sound",
@@ -1764,42 +1750,29 @@
         },
         {
             "adult": false,
-            "gender": 0,
-            "id": 2264331,
-            "known_for_department": "Sound",
-            "name": "Sam Fan",
-            "original_name": "Sam Fan",
-            "popularity": 0.4389,
+            "gender": 1,
+            "id": 2028806,
+            "known_for_department": "Art",
+            "name": "Kristen Jenkins",
+            "original_name": "Kristen Jenkins",
+            "popularity": 0.3648,
             "profile_path": null,
-            "credit_id": "6186ea2ed388ae00612e36f5",
-            "department": "Sound",
-            "job": "Sound Effects Editor"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 1389858,
-            "known_for_department": "Sound",
-            "name": "Jamie Hardt",
-            "original_name": "Jamie Hardt",
-            "popularity": 0.5506,
-            "profile_path": null,
-            "credit_id": "6186eb761fd36f00628453ee",
-            "department": "Sound",
-            "job": "Sound Effects Editor"
+            "credit_id": "6186e979d48cee0024f11f8b",
+            "department": "Art",
+            "job": "Set Designer"
         },
         {
             "adult": false,
             "gender": 0,
-            "id": 1705807,
-            "known_for_department": "Sound",
-            "name": "Takako Ishikawa",
-            "original_name": "Takako Ishikawa",
-            "popularity": 0.4007,
+            "id": 1842147,
+            "known_for_department": "Art",
+            "name": "Chris Sanford",
+            "original_name": "Chris Sanford",
+            "popularity": 0.4092,
             "profile_path": null,
-            "credit_id": "6186eb8cd388ae002c025575",
-            "department": "Sound",
-            "job": "Sound Effects Editor"
+            "credit_id": "6186e9d40752880063cd5b30",
+            "department": "Art",
+            "job": "Set Designer"
         },
         {
             "adult": false,
@@ -1830,19 +1803,6 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 1378171,
-            "known_for_department": "Sound",
-            "name": "Kevin O'Connell",
-            "original_name": "Kevin O'Connell",
-            "popularity": 0.9121,
-            "profile_path": "/3S1AGmA9zP8R1XmkVGQzwE4imZH.jpg",
-            "credit_id": "6186ebc2ddd52d0026baeff0",
-            "department": "Sound",
-            "job": "Sound Re-Recording Mixer"
-        },
-        {
-            "adult": false,
-            "gender": 2,
             "id": 1395447,
             "known_for_department": "Sound",
             "name": "Steven Ticknor",
@@ -1852,19 +1812,6 @@
             "credit_id": "6186ebd0ddd52d008a025bbe",
             "department": "Sound",
             "job": "Supervising Sound Editor"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 1354927,
-            "known_for_department": "Visual Effects",
-            "name": "Ed Bruce",
-            "original_name": "Ed Bruce",
-            "popularity": 0.4213,
-            "profile_path": null,
-            "credit_id": "6186ebfde7414600438f8da3",
-            "department": "Visual Effects",
-            "job": "Visual Effects Supervisor"
         },
         {
             "adult": false,
@@ -1878,6 +1825,32 @@
             "credit_id": "6186ec1975f1ad0027468c92",
             "department": "Visual Effects",
             "job": "Visual Effects Producer"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 1705807,
+            "known_for_department": "Sound",
+            "name": "Takako Ishikawa",
+            "original_name": "Takako Ishikawa",
+            "popularity": 0.4007,
+            "profile_path": null,
+            "credit_id": "6186eb8cd388ae002c025575",
+            "department": "Sound",
+            "job": "Sound Effects Editor"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1354927,
+            "known_for_department": "Visual Effects",
+            "name": "Ed Bruce",
+            "original_name": "Ed Bruce",
+            "popularity": 0.4213,
+            "profile_path": null,
+            "credit_id": "6186ebfde7414600438f8da3",
+            "department": "Visual Effects",
+            "job": "Visual Effects Supervisor"
         },
         {
             "adult": false,
@@ -1895,15 +1868,28 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 1813981,
-            "known_for_department": "Visual Effects",
-            "name": "Michael Killoren",
-            "original_name": "Michael Killoren",
-            "popularity": 0.3616,
+            "id": 1389858,
+            "known_for_department": "Sound",
+            "name": "Jamie Hardt",
+            "original_name": "Jamie Hardt",
+            "popularity": 0.5506,
             "profile_path": null,
-            "credit_id": "6186ec7addd52d008a025d3c",
-            "department": "Visual Effects",
-            "job": "Visual Effects Producer"
+            "credit_id": "6186eb761fd36f00628453ee",
+            "department": "Sound",
+            "job": "Sound Effects Editor"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1378171,
+            "known_for_department": "Sound",
+            "name": "Kevin O'Connell",
+            "original_name": "Kevin O'Connell",
+            "popularity": 0.9121,
+            "profile_path": "/3S1AGmA9zP8R1XmkVGQzwE4imZH.jpg",
+            "credit_id": "6186ebc2ddd52d0026baeff0",
+            "department": "Sound",
+            "job": "Sound Re-Recording Mixer"
         },
         {
             "adult": false,
@@ -1920,53 +1906,14 @@
         },
         {
             "adult": false,
-            "gender": 2,
-            "id": 1649516,
-            "known_for_department": "Visual Effects",
-            "name": "Brendan Seals",
-            "original_name": "Brendan Seals",
-            "popularity": 0.3346,
-            "profile_path": "/74uMNYmh5NHZRBHlhombpvgY1ar.jpg",
-            "credit_id": "6186ecdaddd52d008a025e15",
-            "department": "Visual Effects",
-            "job": "Visual Effects Supervisor"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 1928587,
-            "known_for_department": "Visual Effects",
-            "name": "Chris Waegner",
-            "original_name": "Chris Waegner",
-            "popularity": 0.5605,
-            "profile_path": "/ecz4GEqJL8FxRwgyGaBkfCtpTVy.jpg",
-            "credit_id": "6186ed1869d2800093347fcc",
-            "department": "Visual Effects",
-            "job": "Visual Effects Supervisor"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 1460748,
+            "gender": 1,
+            "id": 1418408,
             "known_for_department": "Costume & Make-Up",
-            "name": "Kate Abraham",
-            "original_name": "Kate Abraham",
-            "popularity": 0.542,
+            "name": "Pamela Waggoner",
+            "original_name": "Pamela Waggoner",
+            "popularity": 0.3038,
             "profile_path": null,
-            "credit_id": "6186ed293faba0002c47a153",
-            "department": "Costume & Make-Up",
-            "job": "Set Costumer"
-        },
-        {
-            "adult": false,
-            "gender": 0,
-            "id": 2014456,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Kevin Boyett",
-            "original_name": "Kevin Boyett",
-            "popularity": 0.3865,
-            "profile_path": null,
-            "credit_id": "6186ed3470309f0043935a2e",
+            "credit_id": "6186ed7813a3880044eeec7f",
             "department": "Costume & Make-Up",
             "job": "Set Costumer"
         },
@@ -1998,6 +1945,19 @@
         },
         {
             "adult": false,
+            "gender": 2,
+            "id": 1649516,
+            "known_for_department": "Visual Effects",
+            "name": "Brendan Seals",
+            "original_name": "Brendan Seals",
+            "popularity": 0.3346,
+            "profile_path": "/74uMNYmh5NHZRBHlhombpvgY1ar.jpg",
+            "credit_id": "6186ecdaddd52d008a025e15",
+            "department": "Visual Effects",
+            "job": "Visual Effects Supervisor"
+        },
+        {
+            "adult": false,
             "gender": 1,
             "id": 1439109,
             "known_for_department": "Costume & Make-Up",
@@ -2011,6 +1971,58 @@
         },
         {
             "adult": false,
+            "gender": 2,
+            "id": 1813981,
+            "known_for_department": "Visual Effects",
+            "name": "Michael Killoren",
+            "original_name": "Michael Killoren",
+            "popularity": 0.3616,
+            "profile_path": null,
+            "credit_id": "6186ec7addd52d008a025d3c",
+            "department": "Visual Effects",
+            "job": "Visual Effects Producer"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 2014456,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Kevin Boyett",
+            "original_name": "Kevin Boyett",
+            "popularity": 0.3865,
+            "profile_path": null,
+            "credit_id": "6186ed3470309f0043935a2e",
+            "department": "Costume & Make-Up",
+            "job": "Set Costumer"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1928587,
+            "known_for_department": "Visual Effects",
+            "name": "Chris Waegner",
+            "original_name": "Chris Waegner",
+            "popularity": 0.5605,
+            "profile_path": "/ecz4GEqJL8FxRwgyGaBkfCtpTVy.jpg",
+            "credit_id": "6186ed1869d2800093347fcc",
+            "department": "Visual Effects",
+            "job": "Visual Effects Supervisor"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 1460748,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Kate Abraham",
+            "original_name": "Kate Abraham",
+            "popularity": 0.542,
+            "profile_path": null,
+            "credit_id": "6186ed293faba0002c47a153",
+            "department": "Costume & Make-Up",
+            "job": "Set Costumer"
+        },
+        {
+            "adult": false,
             "gender": 0,
             "id": 2092975,
             "known_for_department": "Costume & Make-Up",
@@ -2019,19 +2031,6 @@
             "popularity": 0.2355,
             "profile_path": null,
             "credit_id": "6186ed6c1fd36f00628457eb",
-            "department": "Costume & Make-Up",
-            "job": "Set Costumer"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 1418408,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Pamela Waggoner",
-            "original_name": "Pamela Waggoner",
-            "popularity": 0.3038,
-            "profile_path": null,
-            "credit_id": "6186ed7813a3880044eeec7f",
             "department": "Costume & Make-Up",
             "job": "Set Costumer"
         },
@@ -2090,6 +2089,19 @@
         {
             "adult": false,
             "gender": 2,
+            "id": 1578283,
+            "known_for_department": "Acting",
+            "name": "Sergio Garcia",
+            "original_name": "Sergio Garcia",
+            "popularity": 0.4712,
+            "profile_path": null,
+            "credit_id": "61bfe8dff28838001cc70fe5",
+            "department": "Crew",
+            "job": "Stunt Double"
+        },
+        {
+            "adult": false,
+            "gender": 2,
             "id": 7625,
             "known_for_department": "Writing",
             "name": "Steve Ditko",
@@ -2099,6 +2111,19 @@
             "credit_id": "61bfdda2383df20062cdf586",
             "department": "Writing",
             "job": "Comic Book"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1203115,
+            "known_for_department": "Crew",
+            "name": "Ben Jenkin",
+            "original_name": "Ben Jenkin",
+            "popularity": 0.4945,
+            "profile_path": "/gV6FlbpKCUrJIZfr2Ox18TfopX3.jpg",
+            "credit_id": "61bfe8f14da3d40040cb1232",
+            "department": "Crew",
+            "job": "Stunt Double"
         },
         {
             "adult": false,
@@ -2128,19 +2153,6 @@
         },
         {
             "adult": false,
-            "gender": 0,
-            "id": 1452866,
-            "known_for_department": "Crew",
-            "name": "Martin De Boer",
-            "original_name": "Martin De Boer",
-            "popularity": 0.5608,
-            "profile_path": "/1rW45F4VBwBzaK2kXdCOQ6vjJuj.jpg",
-            "credit_id": "61bfe88c873f000042c04451",
-            "department": "Crew",
-            "job": "Acting Double"
-        },
-        {
-            "adult": false,
             "gender": 2,
             "id": 1044956,
             "known_for_department": "Acting",
@@ -2149,6 +2161,19 @@
             "popularity": 0.3354,
             "profile_path": "/xHbhOv2BzC3hKekpDDXK9Up4XYp.jpg",
             "credit_id": "61bfe8a20143250065ddfa4c",
+            "department": "Crew",
+            "job": "Acting Double"
+        },
+        {
+            "adult": false,
+            "gender": 0,
+            "id": 1452866,
+            "known_for_department": "Crew",
+            "name": "Martin De Boer",
+            "original_name": "Martin De Boer",
+            "popularity": 0.5608,
+            "profile_path": "/1rW45F4VBwBzaK2kXdCOQ6vjJuj.jpg",
+            "credit_id": "61bfe88c873f000042c04451",
             "department": "Crew",
             "job": "Acting Double"
         },
@@ -2180,29 +2205,16 @@
         },
         {
             "adult": false,
-            "gender": 2,
-            "id": 1578283,
-            "known_for_department": "Acting",
-            "name": "Sergio Garcia",
-            "original_name": "Sergio Garcia",
-            "popularity": 0.4712,
-            "profile_path": null,
-            "credit_id": "61bfe8dff28838001cc70fe5",
-            "department": "Crew",
-            "job": "Stunt Double"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 1203115,
-            "known_for_department": "Crew",
-            "name": "Ben Jenkin",
-            "original_name": "Ben Jenkin",
-            "popularity": 0.4945,
-            "profile_path": "/gV6FlbpKCUrJIZfr2Ox18TfopX3.jpg",
-            "credit_id": "61bfe8f14da3d40040cb1232",
-            "department": "Crew",
-            "job": "Stunt Double"
+            "gender": 1,
+            "id": 1204244,
+            "known_for_department": "Editing",
+            "name": "Leigh Folsom Boyd",
+            "original_name": "Leigh Folsom Boyd",
+            "popularity": 0.4125,
+            "profile_path": "/twDY2v2jGPc5d8KBNb2wzuDr1I0.jpg",
+            "credit_id": "61d2bbe71c09fb006e01e9c9",
+            "department": "Editing",
+            "job": "Editor"
         },
         {
             "adult": false,
@@ -2214,19 +2226,6 @@
             "popularity": 0.6041,
             "profile_path": "/fJePTuHsOeT8z4D6LFZlSMkDEqF.jpg",
             "credit_id": "61d2bbd542f19f0064820c1d",
-            "department": "Editing",
-            "job": "Editor"
-        },
-        {
-            "adult": false,
-            "gender": 1,
-            "id": 1204244,
-            "known_for_department": "Editing",
-            "name": "Leigh Folsom Boyd",
-            "original_name": "Leigh Folsom Boyd",
-            "popularity": 0.4125,
-            "profile_path": "/twDY2v2jGPc5d8KBNb2wzuDr1I0.jpg",
-            "credit_id": "61d2bbe71c09fb006e01e9c9",
             "department": "Editing",
             "job": "Editor"
         },
@@ -2349,19 +2348,6 @@
         },
         {
             "adult": false,
-            "gender": 2,
-            "id": 10850,
-            "known_for_department": "Production",
-            "name": "Kevin Feige",
-            "original_name": "Kevin Feige",
-            "popularity": 4.0283,
-            "profile_path": "/vbCNOAGNqox21Q462rY4w2WL9Eo.jpg",
-            "credit_id": "5d8e28e38289a0000fcc3342",
-            "department": "Production",
-            "job": "Producer"
-        },
-        {
-            "adult": false,
             "gender": 1,
             "id": 1425616,
             "known_for_department": "Production",
@@ -2370,6 +2356,19 @@
             "popularity": 2.3508,
             "profile_path": "/texxoBV4naFHyuSii6jyxlfuEvK.jpg",
             "credit_id": "5d8e333b8289a00029cc4377",
+            "department": "Production",
+            "job": "Producer"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 10850,
+            "known_for_department": "Production",
+            "name": "Kevin Feige",
+            "original_name": "Kevin Feige",
+            "popularity": 4.0283,
+            "profile_path": "/vbCNOAGNqox21Q462rY4w2WL9Eo.jpg",
+            "credit_id": "5d8e28e38289a0000fcc3342",
             "department": "Production",
             "job": "Producer"
         },
@@ -2518,16 +2517,16 @@
         },
         {
             "adult": false,
-            "gender": 1,
-            "id": 1408293,
-            "known_for_department": "Costume & Make-Up",
-            "name": "Linda Flowers",
-            "original_name": "Linda Flowers",
-            "popularity": 0.4239,
-            "profile_path": "/sC9of3RKFQ3RYNQMeX1SbJI0dBe.jpg",
-            "credit_id": "5fd05142691cd5003d1c4fb7",
-            "department": "Costume & Make-Up",
-            "job": "Hair Department Head"
+            "gender": 2,
+            "id": 83071,
+            "known_for_department": "Directing",
+            "name": "David H. Venghaus Jr.",
+            "original_name": "David H. Venghaus Jr.",
+            "popularity": 0.5555,
+            "profile_path": null,
+            "credit_id": "5fd051e9d7cd0600407cca77",
+            "department": "Directing",
+            "job": "First Assistant Director"
         },
         {
             "adult": false,
@@ -2545,15 +2544,15 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 2690276,
-            "known_for_department": "Production",
-            "name": "Steven S. Shapiro",
-            "original_name": "Steven S. Shapiro",
-            "popularity": 0.2946,
+            "id": 1787802,
+            "known_for_department": "Directing",
+            "name": "Brian Avery Galligan",
+            "original_name": "Brian Avery Galligan",
+            "popularity": 0.4842,
             "profile_path": null,
-            "credit_id": "5fd05192798c94003fc10c9e",
-            "department": "Production",
-            "job": "Production Executive"
+            "credit_id": "5fd051d968929c003bc48070",
+            "department": "Directing",
+            "job": "Second Unit First Assistant Director"
         },
         {
             "adult": false,
@@ -2571,41 +2570,41 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 1787802,
-            "known_for_department": "Directing",
-            "name": "Brian Avery Galligan",
-            "original_name": "Brian Avery Galligan",
-            "popularity": 0.4842,
+            "id": 2690276,
+            "known_for_department": "Production",
+            "name": "Steven S. Shapiro",
+            "original_name": "Steven S. Shapiro",
+            "popularity": 0.2946,
             "profile_path": null,
-            "credit_id": "5fd051d968929c003bc48070",
-            "department": "Directing",
-            "job": "Second Unit First Assistant Director"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 83071,
-            "known_for_department": "Directing",
-            "name": "David H. Venghaus Jr.",
-            "original_name": "David H. Venghaus Jr.",
-            "popularity": 0.5555,
-            "profile_path": null,
-            "credit_id": "5fd051e9d7cd0600407cca77",
-            "department": "Directing",
-            "job": "First Assistant Director"
+            "credit_id": "5fd05192798c94003fc10c9e",
+            "department": "Production",
+            "job": "Production Executive"
         },
         {
             "adult": false,
             "gender": 1,
-            "id": 13588,
+            "id": 1408293,
+            "known_for_department": "Costume & Make-Up",
+            "name": "Linda Flowers",
+            "original_name": "Linda Flowers",
+            "popularity": 0.4239,
+            "profile_path": "/sC9of3RKFQ3RYNQMeX1SbJI0dBe.jpg",
+            "credit_id": "5fd05142691cd5003d1c4fb7",
+            "department": "Costume & Make-Up",
+            "job": "Hair Department Head"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 2057527,
             "known_for_department": "Art",
-            "name": "Rosemary Brandenburg",
-            "original_name": "Rosemary Brandenburg",
-            "popularity": 0.8232,
-            "profile_path": "/6Y2njZ9oTpKNyL0Pf9JDEWvJBEv.jpg",
-            "credit_id": "5fd112da0ce1bc0040f16f1f",
+            "name": "Richard Bennett",
+            "original_name": "Richard Bennett",
+            "popularity": 0.3936,
+            "profile_path": null,
+            "credit_id": "5fd125d9691cd5003f1d8baa",
             "department": "Art",
-            "job": "Set Decoration"
+            "job": "Storyboard Artist"
         },
         {
             "adult": false,
@@ -2622,16 +2621,16 @@
         },
         {
             "adult": false,
-            "gender": 2,
-            "id": 2057527,
+            "gender": 1,
+            "id": 13588,
             "known_for_department": "Art",
-            "name": "Richard Bennett",
-            "original_name": "Richard Bennett",
-            "popularity": 0.3936,
-            "profile_path": null,
-            "credit_id": "5fd125d9691cd5003f1d8baa",
+            "name": "Rosemary Brandenburg",
+            "original_name": "Rosemary Brandenburg",
+            "popularity": 0.8232,
+            "profile_path": "/6Y2njZ9oTpKNyL0Pf9JDEWvJBEv.jpg",
+            "credit_id": "5fd112da0ce1bc0040f16f1f",
             "department": "Art",
-            "job": "Storyboard Artist"
+            "job": "Set Decoration"
         },
         {
             "adult": false,
@@ -3067,8 +3066,8 @@
             "gender": 1,
             "id": 1202779,
             "known_for_department": "Costume & Make-Up",
-            "name": "Irena Stepi\u0107",
-            "original_name": "Irena Stepi\u0107",
+            "name": "Irena Stepić",
+            "original_name": "Irena Stepić",
             "popularity": 0.4383,
             "profile_path": "/acN2okse9a9VjeZxOhBhPKVqHZ2.jpg",
             "credit_id": "6798ed0de1d5a9c6e08f18c8",
@@ -3275,8 +3274,8 @@
             "gender": 2,
             "id": 2776303,
             "known_for_department": "Visual Effects",
-            "name": "M\u00e5rten Larsson",
-            "original_name": "M\u00e5rten Larsson",
+            "name": "Mårten Larsson",
+            "original_name": "Mårten Larsson",
             "popularity": 0.4783,
             "profile_path": "/bEMMydqEegw3mh2mmudjKosvits.jpg",
             "credit_id": "69224ae8e47e0655870ba1dc",
@@ -3597,6 +3596,28 @@
     "recommendations": [
         {
             "adult": false,
+            "backdrop_path": "/qeQJx07rK2xm8SD2sJxFKhE7gs0.jpg",
+            "id": 969681,
+            "title": "Spider-Man: Brand New Day",
+            "original_title": "Spider-Man: Brand New Day",
+            "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+            "poster_path": "/iPOn6DinuVyLY17YM9mKuPofV08.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                878,
+                28,
+                12
+            ],
+            "popularity": 1656.617,
+            "release_date": "2026-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.918,
+            "vote_count": 1134
+        },
+        {
+            "adult": false,
             "backdrop_path": "/wdwcOBMkt3zmPQuEMxB3FUtMio2.jpg",
             "id": 271110,
             "title": "Captain America: Civil War",
@@ -3615,7 +3636,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.45,
-            "vote_count": 24284
+            "vote_count": 24283
         },
         {
             "adult": false,
@@ -3623,7 +3644,7 @@
             "id": 102382,
             "title": "The Amazing Spider-Man 2",
             "original_title": "The Amazing Spider-Man 2",
-            "overview": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen\u2019s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
+            "overview": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
             "poster_path": "/dGjoPttcbKR5VWg1jQuNFB247KL.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3636,8 +3657,8 @@
             "release_date": "2014-04-16",
             "softcore": false,
             "video": false,
-            "vote_average": 6.551,
-            "vote_count": 14491
+            "vote_average": 6.6,
+            "vote_count": 14490
         },
         {
             "adult": false,
@@ -3659,7 +3680,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.93,
-            "vote_count": 8586
+            "vote_count": 8585
         },
         {
             "adult": false,
@@ -3702,7 +3723,7 @@
             "release_date": "2017-11-15",
             "softcore": false,
             "video": false,
-            "vote_average": 6.1,
+            "vote_average": 6.07,
             "vote_count": 13806
         },
         {
@@ -3725,7 +3746,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.609,
-            "vote_count": 23178
+            "vote_count": 23175
         },
         {
             "adult": false,
@@ -3747,7 +3768,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.231,
-            "vote_count": 10573
+            "vote_count": 10572
         },
         {
             "adult": false,
@@ -3768,8 +3789,8 @@
             "release_date": "2025-04-30",
             "softcore": false,
             "video": false,
-            "vote_average": 7.295,
-            "vote_count": 3810
+            "vote_average": 7.296,
+            "vote_count": 3805
         },
         {
             "adult": false,
@@ -3777,7 +3798,7 @@
             "id": 209112,
             "title": "Batman v Superman: Dawn of Justice",
             "original_title": "Batman v Superman: Dawn of Justice",
-            "overview": "Fearing the actions of a god-like Super Hero left unchecked, Gotham City\u2019s own formidable, forceful vigilante takes on Metropolis\u2019s most revered, modern-day savior, while the world wrestles with what sort of hero it really needs. And with Batman and Superman at war with one another, a new threat quickly arises, putting mankind in greater danger than it\u2019s ever known before.",
+            "overview": "Fearing the actions of a god-like Super Hero left unchecked, Gotham City’s own formidable, forceful vigilante takes on Metropolis’s most revered, modern-day savior, while the world wrestles with what sort of hero it really needs. And with Batman and Superman at war with one another, a new threat quickly arises, putting mankind in greater danger than it’s ever known before.",
             "poster_path": "/5UsK3grJvtQrtzEgqNlDljJW96w.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3790,7 +3811,7 @@
             "release_date": "2016-03-23",
             "softcore": false,
             "video": false,
-            "vote_average": 6.0,
+            "vote_average": 6.008,
             "vote_count": 19197
         },
         {
@@ -3799,7 +3820,7 @@
             "id": 505642,
             "title": "Black Panther: Wakanda Forever",
             "original_title": "Black Panther: Wakanda Forever",
-            "overview": "Queen Ramonda, Shuri, M\u2019Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T\u2019Challa\u2019s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
+            "overview": "Queen Ramonda, Shuri, M’Baku, Okoye and the Dora Milaje fight to protect their nation from intervening world powers in the wake of King T’Challa’s death.  As the Wakandans strive to embrace their next chapter, the heroes must band together with the help of War Dog Nakia and Everett Ross and forge a new path for the kingdom of Wakanda.",
             "poster_path": "/sv1xJUazXeYqALzczSZ3O6nkH75.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3812,8 +3833,8 @@
             "release_date": "2022-11-09",
             "softcore": false,
             "video": false,
-            "vote_average": 7.001,
-            "vote_count": 7623
+            "vote_average": 7.002,
+            "vote_count": 7620
         },
         {
             "adult": false,
@@ -3821,7 +3842,7 @@
             "id": 10138,
             "title": "Iron Man 2",
             "original_title": "Iron Man 2",
-            "overview": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances \u2013 and confront powerful enemies.",
+            "overview": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
             "poster_path": "/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3835,7 +3856,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 6.855,
-            "vote_count": 22660
+            "vote_count": 22659
         },
         {
             "adult": false,
@@ -3843,7 +3864,7 @@
             "id": 100402,
             "title": "Captain America: The Winter Soldier",
             "original_title": "Captain America: The Winter Soldier",
-            "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy\u2014the Winter Soldier.",
+            "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
             "poster_path": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3857,7 +3878,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.655,
-            "vote_count": 20245
+            "vote_count": 20244
         },
         {
             "adult": false,
@@ -3879,7 +3900,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 8.24,
-            "vote_count": 32486
+            "vote_count": 32485
         },
         {
             "adult": false,
@@ -3901,7 +3922,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.364,
-            "vote_count": 23728
+            "vote_count": 23725
         },
         {
             "adult": false,
@@ -3909,7 +3930,7 @@
             "id": 99861,
             "title": "Avengers: Age of Ultron",
             "original_title": "Avengers: Age of Ultron",
-            "overview": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth\u2019s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
+            "overview": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
             "poster_path": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3923,7 +3944,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.276,
-            "vote_count": 24739
+            "vote_count": 24738
         },
         {
             "adult": false,
@@ -3953,7 +3974,7 @@
             "id": 436270,
             "title": "Black Adam",
             "original_title": "Black Adam",
-            "overview": "Nearly 5,000 years after he was bestowed with the almighty powers of the Egyptian gods\u2014and imprisoned just as quickly\u2014Black Adam is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.",
+            "overview": "Nearly 5,000 years after he was bestowed with the almighty powers of the Egyptian gods—and imprisoned just as quickly—Black Adam is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.",
             "poster_path": "/rCtreCr4xiYEWDQTebybolIh6Xe.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3967,7 +3988,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 6.783,
-            "vote_count": 7148
+            "vote_count": 7147
         },
         {
             "adult": false,
@@ -3989,7 +4010,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 5.929,
-            "vote_count": 3522
+            "vote_count": 3521
         },
         {
             "adult": false,
@@ -4011,29 +4032,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 8.239,
-            "vote_count": 28225
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
-            "id": 246655,
-            "title": "X-Men: Apocalypse",
-            "original_title": "X-Men: Apocalypse",
-            "overview": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
-            "poster_path": "/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                878,
-                14,
-                28
-            ],
-            "popularity": 28.9098,
-            "release_date": "2016-05-18",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.526,
-            "vote_count": 13933
+            "vote_count": 28223
         }
     ]
 }

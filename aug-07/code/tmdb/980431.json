@@ -1,6 +1,5 @@
 {
-    "id": 980431,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
         "belongs_to_collection": {
@@ -100,8 +99,8 @@
         "tagline": "The legacy reawakens.",
         "title": "Avatar Aang: The Last Airbender",
         "video": false,
-        "vote_average": 9.303,
-        "vote_count": 707
+        "vote_average": 9.3,
+        "vote_count": 704
     },
     "cast": [
         {
@@ -110,7 +109,7 @@
             "id": 1610783,
             "known_for_department": "Acting",
             "name": "Eric Nam",
-            "original_name": "\uc5d0\ub9ad \ub0a8",
+            "original_name": "에릭 남",
             "popularity": 1.5108,
             "profile_path": "/gEH0b5q9tupL49dmUFkjm9dnxP2.jpg",
             "cast_id": 5,
@@ -151,8 +150,8 @@
             "gender": 2,
             "id": 2775164,
             "known_for_department": "Acting",
-            "name": "Rom\u00e1n Zaragoza",
-            "original_name": "Rom\u00e1n Zaragoza",
+            "name": "Román Zaragoza",
+            "original_name": "Román Zaragoza",
             "popularity": 2.0443,
             "profile_path": "/uWkOkSLqj2POMqkeLk5E5UJzebv.jpg",
             "cast_id": 7,
@@ -305,8 +304,8 @@
             "gender": 2,
             "id": 60851,
             "known_for_department": "Acting",
-            "name": "Fran\u00e7ois Chau",
-            "original_name": "Fran\u00e7ois Chau",
+            "name": "François Chau",
+            "original_name": "François Chau",
             "popularity": 1.129,
             "profile_path": "/fRKnZpGoUBJAEx9gEOkN1bG21D8.jpg",
             "cast_id": 87,
@@ -471,19 +470,6 @@
         },
         {
             "adult": false,
-            "gender": 1,
-            "id": 936669,
-            "known_for_department": "Acting",
-            "name": "Latifa Ouaou",
-            "original_name": "Latifa Ouaou",
-            "popularity": 0.5174,
-            "profile_path": "/tqH1mKrJoVGcMmlCQpw4vnjyLjE.jpg",
-            "credit_id": "662145cbe640d60163c2e928",
-            "department": "Production",
-            "job": "Producer"
-        },
-        {
-            "adult": false,
             "gender": 0,
             "id": 1106862,
             "known_for_department": "Production",
@@ -492,6 +478,19 @@
             "popularity": 0.4624,
             "profile_path": null,
             "credit_id": "662145d17a3c52017d4c9cde",
+            "department": "Production",
+            "job": "Producer"
+        },
+        {
+            "adult": false,
+            "gender": 1,
+            "id": 936669,
+            "known_for_department": "Acting",
+            "name": "Latifa Ouaou",
+            "original_name": "Latifa Ouaou",
+            "popularity": 0.5174,
+            "profile_path": "/tqH1mKrJoVGcMmlCQpw4vnjyLjE.jpg",
+            "credit_id": "662145cbe640d60163c2e928",
             "department": "Production",
             "job": "Producer"
         },
@@ -825,8 +824,8 @@
             "gender": 0,
             "id": 5173690,
             "known_for_department": "Production",
-            "name": "N\u00e9rimen Latreche",
-            "original_name": "N\u00e9rimen Latreche",
+            "name": "Nérimen Latreche",
+            "original_name": "Nérimen Latreche",
             "popularity": 0.2729,
             "profile_path": null,
             "credit_id": "69dd5eb048a4c08af870b373",
@@ -1284,7 +1283,7 @@
             "id": 49444,
             "title": "Kung Fu Panda 2",
             "original_title": "Kung Fu Panda 2",
-            "overview": "Po is finally living the dream as the Dragon Warrior\u2014until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins\u2014and find inner peace before his past tears him apart.",
+            "overview": "Po is finally living the dream as the Dragon Warrior—until a shadow from his past comes roaring back. When the ruthless peacock Lord Shen unleashes a devastating new weapon used to wipe out kung fu masters across the land, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first confront the truth of his origins—and find inner peace before his past tears him apart.",
             "poster_path": "/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1329,7 +1328,7 @@
             "id": 527774,
             "title": "Raya and the Last Dragon",
             "original_title": "Raya and the Last Dragon",
-            "overview": "Long ago, in the fantasy world of Kumandra, humans and dragons lived together in harmony. But when an evil force threatened the land, the dragons sacrificed themselves to save humanity. Now, 500 years later, that same evil has returned and it\u2019s up to a lone warrior, Raya, to track down the legendary last dragon to restore the fractured land and its divided people.",
+            "overview": "Long ago, in the fantasy world of Kumandra, humans and dragons lived together in harmony. But when an evil force threatened the land, the dragons sacrificed themselves to save humanity. Now, 500 years later, that same evil has returned and it’s up to a lone warrior, Raya, to track down the legendary last dragon to restore the fractured land and its divided people.",
             "poster_path": "/5nVhgCzxKbK47OLIKxCR1syulOn.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1345,7 +1344,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.796,
-            "vote_count": 7370
+            "vote_count": 7368
         },
         {
             "adult": false,
@@ -1353,7 +1352,7 @@
             "id": 274862,
             "title": "The Lego Ninjago Movie",
             "original_title": "The Lego Ninjago Movie",
-            "overview": "Six young ninjas are tasked with defending their island home of Ninjago. By night, they\u2019re gifted warriors using their skill and awesome fleet of vehicles to fight villains and monsters. By day, they\u2019re ordinary teens struggling against their greatest enemy....high school.",
+            "overview": "Six young ninjas are tasked with defending their island home of Ninjago. By night, they’re gifted warriors using their skill and awesome fleet of vehicles to fight villains and monsters. By day, they’re ordinary teens struggling against their greatest enemy....high school.",
             "poster_path": "/vUo0pNXGhp2ffTJxiStWt6fHL7F.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1448,7 +1447,7 @@
             "id": 9502,
             "title": "Kung Fu Panda",
             "original_title": "Kung Fu Panda",
-            "overview": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior\u2014a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
+            "overview": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach.",
             "poster_path": "/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1494,7 +1493,7 @@
             "id": 523366,
             "title": "Dragon Rider",
             "original_title": "Dragon Rider",
-            "overview": "An unlikely trio of heroes \u2013 a dragon, a boy and a forest brownie \u2013 embark on an epic adventure to find the \u201cRim of Heaven\u201d - the mythological safe haven for all dragons.",
+            "overview": "An unlikely trio of heroes – a dragon, a boy and a forest brownie – embark on an epic adventure to find the “Rim of Heaven” - the mythological safe haven for all dragons.",
             "poster_path": "/ucDrOXUrVnr9X3ZmXP2Q68HDIHr.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1533,8 +1532,8 @@
             "release_date": "2021-01-15",
             "softcore": false,
             "video": false,
-            "vote_average": 7.842,
-            "vote_count": 1533
+            "vote_average": 7.84,
+            "vote_count": 1531
         },
         {
             "adult": false,
@@ -1542,7 +1541,7 @@
             "id": 64686,
             "title": "47 Ronin",
             "original_title": "47 Ronin",
-            "overview": "Kai\u2014an outcast\u2014joins Oishi, the leader of 47 outcast samurai.  Together they seek vengeance upon the treacherous overlord who killed their master and banished their kind.  To restore honour to their homeland, the warriors embark upon a quest that challenges them with a series of trials that would destroy ordinary warriors.",
+            "overview": "Kai—an outcast—joins Oishi, the leader of 47 outcast samurai.  Together they seek vengeance upon the treacherous overlord who killed their master and banished their kind.  To restore honour to their homeland, the warriors embark upon a quest that challenges them with a series of trials that would destroy ordinary warriors.",
             "poster_path": "/xDHnmcroujCRG0ysYQaiswjbyHd.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1555,8 +1554,8 @@
             "release_date": "2013-12-06",
             "softcore": false,
             "video": false,
-            "vote_average": 6.209,
-            "vote_count": 4205
+            "vote_average": 6.21,
+            "vote_count": 4204
         },
         {
             "adult": false,
@@ -1658,7 +1657,7 @@
             "id": 832502,
             "title": "The Monkey King",
             "original_title": "The Monkey King",
-            "overview": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods \u2014 and his own ego \u2014 along the way.",
+            "overview": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way.",
             "poster_path": "/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
             "media_type": "movie",
             "original_language": "en",

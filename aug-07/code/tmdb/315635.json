@@ -1,6 +1,5 @@
 {
-    "id": 315635,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
         "belongs_to_collection": {
@@ -665,8 +664,8 @@
             "gender": 2,
             "id": 31528,
             "known_for_department": "Acting",
-            "name": "Wayne P\u00e9r\u00e9",
-            "original_name": "Wayne P\u00e9r\u00e9",
+            "name": "Wayne Péré",
+            "original_name": "Wayne Péré",
             "popularity": 0.9666,
             "profile_path": "/lwXHBf6Iy627B7wLgzIy43NKzRi.jpg",
             "cast_id": 100,
@@ -4893,7 +4892,7 @@
         },
         {
             "id": 325783,
-            "name": "clich\u00e9"
+            "name": "cliché"
         },
         {
             "id": 325851,
@@ -4903,55 +4902,11 @@
     "recommendations": [
         {
             "adult": false,
-            "backdrop_path": "/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
-            "id": 102382,
-            "title": "The Amazing Spider-Man 2",
-            "original_title": "The Amazing Spider-Man 2",
-            "overview": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen\u2019s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
-            "poster_path": "/dGjoPttcbKR5VWg1jQuNFB247KL.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                28,
-                12,
-                878
-            ],
-            "popularity": 97.3268,
-            "release_date": "2014-04-16",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.6,
-            "vote_count": 14490
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/qeQJx07rK2xm8SD2sJxFKhE7gs0.jpg",
-            "id": 969681,
-            "title": "Spider-Man: Brand New Day",
-            "original_title": "Spider-Man: Brand New Day",
-            "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-            "poster_path": "/iPOn6DinuVyLY17YM9mKuPofV08.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                878,
-                28,
-                12
-            ],
-            "popularity": 1656.617,
-            "release_date": "2026-07-29",
-            "softcore": false,
-            "video": false,
-            "vote_average": 7.914,
-            "vote_count": 1139
-        },
-        {
-            "adult": false,
             "backdrop_path": "/1RWLMyC9KcFfcaoViMiJGSSZzzr.jpg",
             "id": 100402,
             "title": "Captain America: The Winter Soldier",
             "original_title": "Captain America: The Winter Soldier",
-            "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy\u2014the Winter Soldier.",
+            "overview": "After the cataclysmic events in New York with The Avengers, Steve Rogers, aka Captain America is living quietly in Washington, D.C. and trying to adjust to the modern world. But when a S.H.I.E.L.D. colleague comes under attack, Steve becomes embroiled in a web of intrigue that threatens to put the world at risk. Joining forces with the Black Widow, Captain America struggles to expose the ever-widening conspiracy while fighting off professional assassins sent to silence him at every turn. When the full scope of the villainous plot is revealed, Captain America and the Black Widow enlist the help of a new ally, the Falcon. However, they soon find themselves up against an unexpected and formidable enemy—the Winter Soldier.",
             "poster_path": "/tVFRpFw3xTedgPGqxW0AOI8Qhh0.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -4965,7 +4920,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.655,
-            "vote_count": 20244
+            "vote_count": 20243
         },
         {
             "adult": false,
@@ -4995,7 +4950,7 @@
             "id": 1771,
             "title": "Captain America: The First Avenger",
             "original_title": "Captain America: The First Avenger",
-            "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull \u2013 Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
+            "overview": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull – Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
             "poster_path": "/vSNxAJTlD0r02V9sPYpOjqDZXUK.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -5009,7 +4964,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.009,
-            "vote_count": 22988
+            "vote_count": 22987
         },
         {
             "adult": false,
@@ -5031,7 +4986,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 8.063,
-            "vote_count": 39077
+            "vote_count": 39069
         },
         {
             "adult": false,
@@ -5052,8 +5007,8 @@
             "release_date": "2025-04-30",
             "softcore": false,
             "video": false,
-            "vote_average": 7.296,
-            "vote_count": 3805
+            "vote_average": 7.295,
+            "vote_count": 3803
         },
         {
             "adult": false,
@@ -5097,7 +5052,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.321,
-            "vote_count": 16634
+            "vote_count": 16633
         },
         {
             "adult": false,
@@ -5120,7 +5075,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 8.393,
-            "vote_count": 17554
+            "vote_count": 17553
         },
         {
             "adult": false,
@@ -5163,8 +5118,8 @@
             "release_date": "2023-11-08",
             "softcore": false,
             "video": false,
-            "vote_average": 5.929,
-            "vote_count": 3521
+            "vote_average": 5.93,
+            "vote_count": 3520
         },
         {
             "adult": false,
@@ -5207,8 +5162,8 @@
             "release_date": "2023-02-15",
             "softcore": false,
             "video": false,
-            "vote_average": 6.224,
-            "vote_count": 5966
+            "vote_average": 6.225,
+            "vote_count": 5965
         },
         {
             "adult": false,
@@ -5230,7 +5185,29 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.609,
-            "vote_count": 23176
+            "vote_count": 23175
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/HVcza6tJtWFrLriuh3Ano4Vt46.jpg",
+            "id": 1930,
+            "title": "The Amazing Spider-Man",
+            "original_title": "The Amazing Spider-Man",
+            "overview": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+            "poster_path": "/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                28,
+                12,
+                878
+            ],
+            "popularity": 93.8603,
+            "release_date": "2012-06-23",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.747,
+            "vote_count": 18801
         },
         {
             "adult": false,
@@ -5238,7 +5215,7 @@
             "id": 10138,
             "title": "Iron Man 2",
             "original_title": "Iron Man 2",
-            "overview": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances \u2013 and confront powerful enemies.",
+            "overview": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances – and confront powerful enemies.",
             "poster_path": "/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -5252,7 +5229,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 6.855,
-            "vote_count": 22659
+            "vote_count": 22657
         },
         {
             "adult": false,
@@ -5274,7 +5251,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.324,
-            "vote_count": 5206
+            "vote_count": 5202
         },
         {
             "adult": false,
@@ -5296,7 +5273,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.93,
-            "vote_count": 8585
+            "vote_count": 8583
         },
         {
             "adult": false,
@@ -5318,7 +5295,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.364,
-            "vote_count": 23726
+            "vote_count": 23723
         },
         {
             "adult": false,
@@ -5326,7 +5303,7 @@
             "id": 436270,
             "title": "Black Adam",
             "original_title": "Black Adam",
-            "overview": "Nearly 5,000 years after he was bestowed with the almighty powers of the Egyptian gods\u2014and imprisoned just as quickly\u2014Black Adam is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.",
+            "overview": "Nearly 5,000 years after he was bestowed with the almighty powers of the Egyptian gods—and imprisoned just as quickly—Black Adam is freed from his earthly tomb, ready to unleash his unique form of justice on the modern world.",
             "poster_path": "/rCtreCr4xiYEWDQTebybolIh6Xe.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -5341,6 +5318,28 @@
             "video": false,
             "vote_average": 6.783,
             "vote_count": 7147
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/p2zBTOd4JdmNhkRWHmjKg7hk3s1.jpg",
+            "id": 1924,
+            "title": "Superman",
+            "original_title": "Superman",
+            "overview": "Mild-mannered Clark Kent works as a reporter at the Daily Planet alongside his crush, Lois Lane. Clark must summon his superhero alter-ego when the nefarious Lex Luthor launches a plan to take over the world.",
+            "poster_path": "/d7px1FQxW4tngdACVRsCSaZq0Xl.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                878,
+                28,
+                12
+            ],
+            "popularity": 16.5452,
+            "release_date": "1978-12-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.162,
+            "vote_count": 4352
         }
     ]
 }

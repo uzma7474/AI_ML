@@ -1,6 +1,5 @@
 {
-    "id": 1081003,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/4X2YSe8PaYbsBqX3TDmmIU4vOju.jpg",
         "belongs_to_collection": null,
@@ -725,19 +724,6 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 1325211,
-            "known_for_department": "Art",
-            "name": "Neil Lamont",
-            "original_name": "Neil Lamont",
-            "popularity": 0.4773,
-            "profile_path": "/3FDtrWmEdfOyTsWkjjIqS17rxAm.jpg",
-            "credit_id": "66cefa2fa54b07197ca46f89",
-            "department": "Art",
-            "job": "Production Design"
-        },
-        {
-            "adult": false,
-            "gender": 2,
             "id": 1691976,
             "known_for_department": "Visual Effects",
             "name": "Geoffrey Baumann",
@@ -747,6 +733,19 @@
             "credit_id": "66cef94185f7b593372b9851",
             "department": "Visual Effects",
             "job": "Visual Effects Supervisor"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 1325211,
+            "known_for_department": "Art",
+            "name": "Neil Lamont",
+            "original_name": "Neil Lamont",
+            "popularity": 0.4773,
+            "profile_path": "/3FDtrWmEdfOyTsWkjjIqS17rxAm.jpg",
+            "credit_id": "66cefa2fa54b07197ca46f89",
+            "department": "Art",
+            "job": "Production Design"
         },
         {
             "adult": false,
@@ -1130,8 +1129,8 @@
             "gender": 2,
             "id": 2770611,
             "known_for_department": "Crew",
-            "name": "Bogdan Kum\u0161ackij",
-            "original_name": "Bogdan Kum\u0161ackij",
+            "name": "Bogdan Kumšackij",
+            "original_name": "Bogdan Kumšackij",
             "popularity": 0.7544,
             "profile_path": "/bJSkpkpRSbb7DgIVovxKu2cagN6.jpg",
             "credit_id": "68386f57df895e1db1730ff3",
@@ -1208,8 +1207,8 @@
             "gender": 0,
             "id": 5470614,
             "known_for_department": "Visual Effects",
-            "name": "Lo\u00efc Mireault",
-            "original_name": "Lo\u00efc Mireault",
+            "name": "Loïc Mireault",
+            "original_name": "Loïc Mireault",
             "popularity": 0.2764,
             "profile_path": null,
             "credit_id": "68b869a6fc53c833ae8cd8a9",
@@ -2001,8 +2000,8 @@
             "gender": 1,
             "id": 2999931,
             "known_for_department": "Crew",
-            "name": "M\u00e9lissa Humler",
-            "original_name": "M\u00e9lissa Humler",
+            "name": "Mélissa Humler",
+            "original_name": "Mélissa Humler",
             "popularity": 0.4381,
             "profile_path": null,
             "credit_id": "6a51a62607cb7260be608dc2",
@@ -2014,8 +2013,8 @@
             "gender": 2,
             "id": 3345198,
             "known_for_department": "Crew",
-            "name": "Gyula T\u00f3th",
-            "original_name": "Gyula T\u00f3th",
+            "name": "Gyula Tóth",
+            "original_name": "Gyula Tóth",
             "popularity": 0.7839,
             "profile_path": null,
             "credit_id": "6a51a65185272ce905120904",
@@ -2053,8 +2052,8 @@
             "gender": 1,
             "id": 5476755,
             "known_for_department": "Sound",
-            "name": "Amal\u00eda Sif Jessen",
-            "original_name": "Amal\u00eda Sif Jessen",
+            "name": "Amalía Sif Jessen",
+            "original_name": "Amalía Sif Jessen",
             "popularity": 0.3143,
             "profile_path": null,
             "credit_id": "6a5f4f84816fd558903332b3",
@@ -2179,7 +2178,7 @@
             "release_date": "2013-06-12",
             "softcore": false,
             "video": false,
-            "vote_average": 6.7,
+            "vote_average": 6.657,
             "vote_count": 16421
         },
         {
@@ -2188,7 +2187,7 @@
             "id": 618354,
             "title": "Superman: Man of Tomorrow",
             "original_title": "Superman: Man of Tomorrow",
-            "overview": "It\u2019s the dawn of a new age of heroes, and Metropolis has just met its first. But as Daily Planet intern Clark Kent \u2013 working alongside reporter Lois Lane \u2013 secretly wields his alien powers of flight, super-strength and x-ray vision in the battle for good, there\u2019s even greater trouble on the horizon.",
+            "overview": "It’s the dawn of a new age of heroes, and Metropolis has just met its first. But as Daily Planet intern Clark Kent – working alongside reporter Lois Lane – secretly wields his alien powers of flight, super-strength and x-ray vision in the battle for good, there’s even greater trouble on the horizon.",
             "poster_path": "/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2245,8 +2244,8 @@
             "release_date": "2025-07-09",
             "softcore": false,
             "video": false,
-            "vote_average": 7.324,
-            "vote_count": 5206
+            "vote_average": 7.323,
+            "vote_count": 5203
         },
         {
             "adult": false,
@@ -2268,7 +2267,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 8.239,
-            "vote_count": 28223
+            "vote_count": 28221
         },
         {
             "adult": false,
@@ -2290,7 +2289,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 5.917,
-            "vote_count": 22271
+            "vote_count": 22270
         },
         {
             "adult": false,
@@ -2320,7 +2319,7 @@
             "id": 299537,
             "title": "Captain Marvel",
             "original_title": "Captain Marvel",
-            "overview": "The story follows Carol Danvers as she becomes one of the universe\u2019s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
+            "overview": "The story follows Carol Danvers as she becomes one of the universe’s most powerful heroes when Earth is caught in the middle of a galactic war between two alien races. Set in the 1990s, Captain Marvel is an all-new adventure from a previously unseen period in the history of the Marvel Cinematic Universe.",
             "poster_path": "/AtsgWhDnHTq68L0lLsUrCnM7TjG.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2334,7 +2333,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 6.778,
-            "vote_count": 16949
+            "vote_count": 16948
         },
         {
             "adult": false,
@@ -2342,7 +2341,7 @@
             "id": 305470,
             "title": "Power Rangers",
             "original_title": "Power Rangers",
-            "overview": "Five ordinary teens must become something extraordinary when they learn that their small town of Angel Grove \u2014 and the world \u2014 is on the verge of being obliterated by an alien threat. Chosen by destiny, our heroes quickly discover they are the only ones who can save the planet. But to do so, they will have to overcome their real-life issues and before it\u2019s too late, band together as the Power Rangers.",
+            "overview": "Five ordinary teens must become something extraordinary when they learn that their small town of Angel Grove — and the world — is on the verge of being obliterated by an alien threat. Chosen by destiny, our heroes quickly discover they are the only ones who can save the planet. But to do so, they will have to overcome their real-life issues and before it’s too late, band together as the Power Rangers.",
             "poster_path": "/bKYKyyIv5YnisxjZtDreWtYA386.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2399,8 +2398,8 @@
             "release_date": "2023-11-08",
             "softcore": false,
             "video": false,
-            "vote_average": 5.929,
-            "vote_count": 3521
+            "vote_average": 5.93,
+            "vote_count": 3520
         },
         {
             "adult": false,
@@ -2408,7 +2407,7 @@
             "id": 934632,
             "title": "Rebel Moon - Part Two: The Scargiver",
             "original_title": "Rebel Moon - Part Two: The Scargiver",
-            "overview": "The rebels gear up for battle against the ruthless forces of the Motherworld as unbreakable bonds are forged, heroes emerge \u2014 and legends are made.",
+            "overview": "The rebels gear up for battle against the ruthless forces of the Motherworld as unbreakable bonds are forged, heroes emerge — and legends are made.",
             "poster_path": "/95gnJZIk2rEkMO0Ch46x5CVjnms.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2444,7 +2443,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 8.24,
-            "vote_count": 32485
+            "vote_count": 32483
         },
         {
             "adult": false,
@@ -2510,7 +2509,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 5.966,
-            "vote_count": 7179
+            "vote_count": 7178
         },
         {
             "adult": false,
@@ -2518,7 +2517,7 @@
             "id": 297556,
             "title": "Justice League: Throne of Atlantis",
             "original_title": "Justice League: Throne of Atlantis",
-            "overview": "After the events of Justice League: War, Ocean Master and Black Manta have declared a war against the surface in retaliation of the aftermath of Apokoliptian-tyrant Darkseid's planetary invasion. Queen Atlanna seeks out her other son, Ocean Master\u2019s half-brother Arthur Curry, a half-human with aquatic powers with no knowledge of his Atlantean heritage, to restore balance.  Living with powers he doesn\u2019t understand and seeing the danger around him, Curry takes steps to embrace his destiny, joining the Justice League, and with his new teammates he battles to save Earth from total destruction.",
+            "overview": "After the events of Justice League: War, Ocean Master and Black Manta have declared a war against the surface in retaliation of the aftermath of Apokoliptian-tyrant Darkseid's planetary invasion. Queen Atlanna seeks out her other son, Ocean Master’s half-brother Arthur Curry, a half-human with aquatic powers with no knowledge of his Atlantean heritage, to restore balance.  Living with powers he doesn’t understand and seeing the danger around him, Curry takes steps to embrace his destiny, joining the Justice League, and with his new teammates he battles to save Earth from total destruction.",
             "poster_path": "/iaYZA8teYeIxmR8wRrEED5wwR0u.jpg",
             "media_type": "movie",
             "original_language": "en",

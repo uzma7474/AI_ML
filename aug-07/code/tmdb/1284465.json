@@ -1,6 +1,5 @@
 {
-    "id": 1284465,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
         "belongs_to_collection": null,
@@ -66,7 +65,7 @@
         "title": "The Death of Robin Hood",
         "video": false,
         "vote_average": 6.5,
-        "vote_count": 164
+        "vote_count": 163
     },
     "cast": [
         {
@@ -102,8 +101,8 @@
             "gender": 2,
             "id": 137905,
             "known_for_department": "Acting",
-            "name": "Bill Skarsg\u00e5rd",
-            "original_name": "Bill Skarsg\u00e5rd",
+            "name": "Bill Skarsgård",
+            "original_name": "Bill Skarsgård",
             "popularity": 6.1081,
             "profile_path": "/yGML6E9OtHQ5PFSvxoIj901tvsL.jpg",
             "cast_id": 14,
@@ -368,15 +367,15 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 554,
-            "known_for_department": "Production",
-            "name": "Aaron Ryder",
-            "original_name": "Aaron Ryder",
-            "popularity": 0.7901,
-            "profile_path": "/2ReBSLRRFjud0Qp3BfnvLheddBj.jpg",
-            "credit_id": "66350370813cb6012487ba42",
-            "department": "Production",
-            "job": "Producer"
+            "id": 2580328,
+            "known_for_department": "Directing",
+            "name": "Michael Sarnoski",
+            "original_name": "Michael Sarnoski",
+            "popularity": 1.6261,
+            "profile_path": "/s2bl2Ct2BNLZjXqxHt7SpYgYzLD.jpg",
+            "credit_id": "6635035466565a0126148e99",
+            "department": "Directing",
+            "job": "Director"
         },
         {
             "adult": false,
@@ -387,9 +386,22 @@
             "original_name": "Michael Sarnoski",
             "popularity": 1.6261,
             "profile_path": "/s2bl2Ct2BNLZjXqxHt7SpYgYzLD.jpg",
-            "credit_id": "663503dc99d5c301265771f1",
+            "credit_id": "6635035fc3926601236e4545",
+            "department": "Writing",
+            "job": "Writer"
+        },
+        {
+            "adult": false,
+            "gender": 2,
+            "id": 554,
+            "known_for_department": "Production",
+            "name": "Aaron Ryder",
+            "original_name": "Aaron Ryder",
+            "popularity": 0.7901,
+            "profile_path": "/2ReBSLRRFjud0Qp3BfnvLheddBj.jpg",
+            "credit_id": "66350370813cb6012487ba42",
             "department": "Production",
-            "job": "Executive Producer"
+            "job": "Producer"
         },
         {
             "adult": false,
@@ -419,6 +431,19 @@
         },
         {
             "adult": false,
+            "gender": 2,
+            "id": 3669816,
+            "known_for_department": "Production",
+            "name": "Jon Rosenberg",
+            "original_name": "Jon Rosenberg",
+            "popularity": 0.5448,
+            "profile_path": null,
+            "credit_id": "663503bf6611b4012d672afd",
+            "department": "Production",
+            "job": "Executive Producer"
+        },
+        {
+            "adult": false,
             "gender": 0,
             "id": 4691915,
             "known_for_department": "Production",
@@ -433,41 +458,15 @@
         {
             "adult": false,
             "gender": 2,
-            "id": 3669816,
-            "known_for_department": "Production",
-            "name": "Jon Rosenberg",
-            "original_name": "Jon Rosenberg",
-            "popularity": 0.5448,
-            "profile_path": null,
-            "credit_id": "663503bf6611b4012d672afd",
+            "id": 2580328,
+            "known_for_department": "Directing",
+            "name": "Michael Sarnoski",
+            "original_name": "Michael Sarnoski",
+            "popularity": 1.6261,
+            "profile_path": "/s2bl2Ct2BNLZjXqxHt7SpYgYzLD.jpg",
+            "credit_id": "663503dc99d5c301265771f1",
             "department": "Production",
             "job": "Executive Producer"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 2580328,
-            "known_for_department": "Directing",
-            "name": "Michael Sarnoski",
-            "original_name": "Michael Sarnoski",
-            "popularity": 1.6261,
-            "profile_path": "/s2bl2Ct2BNLZjXqxHt7SpYgYzLD.jpg",
-            "credit_id": "6635035466565a0126148e99",
-            "department": "Directing",
-            "job": "Director"
-        },
-        {
-            "adult": false,
-            "gender": 2,
-            "id": 2580328,
-            "known_for_department": "Directing",
-            "name": "Michael Sarnoski",
-            "original_name": "Michael Sarnoski",
-            "popularity": 1.6261,
-            "profile_path": "/s2bl2Ct2BNLZjXqxHt7SpYgYzLD.jpg",
-            "credit_id": "6635035fc3926601236e4545",
-            "department": "Writing",
-            "job": "Writer"
         },
         {
             "adult": false,
@@ -1280,8 +1279,8 @@
             "gender": 0,
             "id": 4558398,
             "known_for_department": "Camera",
-            "name": "D\u00e1ire Mac An tSaoir",
-            "original_name": "D\u00e1ire Mac An tSaoir",
+            "name": "Dáire Mac An tSaoir",
+            "original_name": "Dáire Mac An tSaoir",
             "popularity": 0.6386,
             "profile_path": null,
             "credit_id": "6a56c9775d740c151ba7d321",
@@ -1362,7 +1361,7 @@
             "id": 77221,
             "title": "Black Gold",
             "original_title": "Black Gold",
-            "overview": "On the Arabian Peninsula in the 1930s, two warring leaders come face to face. The victorious Nesib, Emir of Hobeika, lays down his peace terms to rival Amar, Sultan of Salmaah. The two men agree that neither can lay claim to the area of no man\u2019s land between them called The Yellow Belt. In return, Nesib adopts Amar\u2019s two boys Saleeh and Auda as a guarantee against invasion. Twelve years later, Saleeh and Auda have grown into young men. Saleeh, the warrior, itches to escape his gilded cage and return to his father\u2019s land. Auda cares only for books and the pursuit of knowledge. One day, their adopted father Nesib is visited by an American from Texas. He tells the Emir that his land is blessed with oil and promises him riches beyond his wildest imagination. Nesib imagines a realm of infinite possibility, a kingdom with roads, schools and hospitals all paid for by the black gold beneath the barren sand. There is only one problem. The precious oil is located in the Yellow Belt.",
+            "overview": "On the Arabian Peninsula in the 1930s, two warring leaders come face to face. The victorious Nesib, Emir of Hobeika, lays down his peace terms to rival Amar, Sultan of Salmaah. The two men agree that neither can lay claim to the area of no man’s land between them called The Yellow Belt. In return, Nesib adopts Amar’s two boys Saleeh and Auda as a guarantee against invasion. Twelve years later, Saleeh and Auda have grown into young men. Saleeh, the warrior, itches to escape his gilded cage and return to his father’s land. Auda cares only for books and the pursuit of knowledge. One day, their adopted father Nesib is visited by an American from Texas. He tells the Emir that his land is blessed with oil and promises him riches beyond his wildest imagination. Nesib imagines a realm of infinite possibility, a kingdom with roads, schools and hospitals all paid for by the black gold beneath the barren sand. There is only one problem. The precious oil is located in the Yellow Belt.",
             "poster_path": "/9ikn974ObBFOnIre7JE4tDwQnGd.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1493,7 +1492,7 @@
             "id": 1280450,
             "title": "Stolen Girl",
             "original_title": "Stolen Girl",
-            "overview": "In 1993, Maureen\u2019s six-year-old daughter Amina is snuck out of the country by her ex-husband, Karim. After years of unsuccessful attempts to find her, Maureen intersects with a professional retriever of internationally abducted children who promises to help her find Amina in exchange for her collaboration.",
+            "overview": "In 1993, Maureen’s six-year-old daughter Amina is snuck out of the country by her ex-husband, Karim. After years of unsuccessful attempts to find her, Maureen intersects with a professional retriever of internationally abducted children who promises to help her find Amina in exchange for her collaboration.",
             "poster_path": "/fZlNXEHZsBp7unqw009MeBbMv87.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1603,7 +1602,7 @@
             "id": 572751,
             "title": "Seized",
             "original_title": "Seized",
-            "overview": "Hiding out with his son Taylor on the Mexican coast, Nero hopes to put his violent Special Forces career behind him. But after Nero\u2019s home is attacked and Taylor is abducted, the mysterious Mzamo orders Nero to slaughter the members of three rival crime syndicates. If he fails, Taylor will die. Now, with bullets flying and bodies dropping as Nero completes his mission, he races to find Mzamo\u2019s hideout and seek revenge.",
+            "overview": "Hiding out with his son Taylor on the Mexican coast, Nero hopes to put his violent Special Forces career behind him. But after Nero’s home is attacked and Taylor is abducted, the mysterious Mzamo orders Nero to slaughter the members of three rival crime syndicates. If he fails, Taylor will die. Now, with bullets flying and bodies dropping as Nero completes his mission, he races to find Mzamo’s hideout and seek revenge.",
             "poster_path": "/A4SHHEf6MH1Z1GmUZBtHwJL7YbY.jpg",
             "media_type": "movie",
             "original_language": "en",

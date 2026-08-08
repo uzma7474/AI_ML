@@ -1,6 +1,5 @@
 {
-    "id": 1108427,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
         "belongs_to_collection": null,
@@ -90,8 +89,8 @@
             "gender": 1,
             "id": 4247263,
             "known_for_department": "Acting",
-            "name": "Catherine Laga\u02bbaia",
-            "original_name": "Catherine Laga\u02bbaia",
+            "name": "Catherine Lagaʻaia",
+            "original_name": "Catherine Lagaʻaia",
             "popularity": 2.5807,
             "profile_path": "/2KRIRDwy1CtY7Bge3aqVZrORelc.jpg",
             "cast_id": 19,
@@ -263,7 +262,7 @@
             "popularity": 0.4003,
             "profile_path": "/vo9EoB4dB4gRAtDLX2q0fV7aQvf.jpg",
             "cast_id": 244,
-            "character": "Elder Lua\u02bbiufi",
+            "character": "Elder Luaʻiufi",
             "credit_id": "6a593275995bb40062d64486",
             "order": 12
         },
@@ -272,8 +271,8 @@
             "gender": 0,
             "id": 6352143,
             "known_for_department": "Acting",
-            "name": "La Masae Fa\u2018amausili-Siliato",
-            "original_name": "La Masae Fa\u2018amausili-Siliato",
+            "name": "La Masae Fa‘amausili-Siliato",
+            "original_name": "La Masae Fa‘amausili-Siliato",
             "popularity": 0.137,
             "profile_path": null,
             "cast_id": 245,
@@ -286,8 +285,8 @@
             "gender": 0,
             "id": 6352145,
             "known_for_department": "Acting",
-            "name": "Ehulani Hope K\u0101ne",
-            "original_name": "Ehulani Hope K\u0101ne",
+            "name": "Ehulani Hope Kāne",
+            "original_name": "Ehulani Hope Kāne",
             "popularity": 0.1844,
             "profile_path": null,
             "cast_id": 246,
@@ -300,8 +299,8 @@
             "gender": 0,
             "id": 6352146,
             "known_for_department": "Acting",
-            "name": "Hanal\u0113 Ka\u2018anapu",
-            "original_name": "Hanal\u0113 Ka\u2018anapu",
+            "name": "Hanalē Ka‘anapu",
+            "original_name": "Hanalē Ka‘anapu",
             "popularity": 0.176,
             "profile_path": null,
             "cast_id": 247,
@@ -509,8 +508,8 @@
             "gender": 1,
             "id": 1564846,
             "known_for_department": "Acting",
-            "name": "Auli\u02bbi Cravalho",
-            "original_name": "Auli\u02bbi Cravalho",
+            "name": "Auliʻi Cravalho",
+            "original_name": "Auliʻi Cravalho",
             "popularity": 2.2014,
             "profile_path": "/vEroqcnM2g6yY7qXDAie7hx2Cyp.jpg",
             "credit_id": "642b4434ac8e6b0111c70185",
@@ -574,8 +573,8 @@
             "gender": 2,
             "id": 51898,
             "known_for_department": "Camera",
-            "name": "\u00d3scar Faura",
-            "original_name": "\u00d3scar Faura",
+            "name": "Óscar Faura",
+            "original_name": "Óscar Faura",
             "popularity": 0.3681,
             "profile_path": "/jpyvVP6Oz6Tt3BbmdHDRicPXui7.jpg",
             "credit_id": "66d5c08950e1c08155182418",
@@ -886,8 +885,8 @@
             "gender": 2,
             "id": 79790,
             "known_for_department": "Lighting",
-            "name": "Rafael E. S\u00e1nchez",
-            "original_name": "Rafael E. S\u00e1nchez",
+            "name": "Rafael E. Sánchez",
+            "original_name": "Rafael E. Sánchez",
             "popularity": 0.5393,
             "profile_path": null,
             "credit_id": "67cbb98405adfb9eb95b976b",
@@ -1523,8 +1522,8 @@
             "gender": 1,
             "id": 1830688,
             "known_for_department": "Acting",
-            "name": "Michelle Cort\u00e9s",
-            "original_name": "Michelle Cort\u00e9s",
+            "name": "Michelle Cortés",
+            "original_name": "Michelle Cortés",
             "popularity": 0.6206,
             "profile_path": "/uP0qpUWb3oK3Whlx7BjFd59oxQn.jpg",
             "credit_id": "694cd2bc35e86b53f47ab46f",
@@ -2213,7 +2212,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.565,
-            "vote_count": 13898
+            "vote_count": 13896
         },
         {
             "adult": false,
@@ -2236,8 +2235,8 @@
             "release_date": "2024-11-21",
             "softcore": false,
             "video": false,
-            "vote_average": 6.987,
-            "vote_count": 3200
+            "vote_average": 6.988,
+            "vote_count": 3199
         },
         {
             "adult": false,
@@ -2245,7 +2244,7 @@
             "id": 560057,
             "title": "The Sea Beast",
             "original_title": "The Sea Beast",
-            "overview": "When a young girl stows away on the ship of a legendary sea monster hunter, they launch an epic journey into uncharted waters \u2014 and make history to boot.",
+            "overview": "When a young girl stows away on the ship of a legendary sea monster hunter, they launch an epic journey into uncharted waters — and make history to boot.",
             "poster_path": "/9Zfv4Ap1e8eKOYnZPtYaWhLkk0d.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2306,8 +2305,8 @@
             "release_date": "2012-03-12",
             "softcore": false,
             "video": false,
-            "vote_average": 6.533,
-            "vote_count": 1233
+            "vote_average": 6.536,
+            "vote_count": 1232
         },
         {
             "adult": false,
@@ -2404,7 +2403,7 @@
             "id": 58,
             "title": "Pirates of the Caribbean: Dead Man's Chest",
             "original_title": "Pirates of the Caribbean: Dead Man's Chest",
-            "overview": "Captain Jack Sparrow\u2019s got a blood debt to pay: he owes his soul to the legendary Davy Jones, ghastly Ruler of the Ocean Depths. To escape eternal servitude aboard the Flying Dutchman, ever-crafty Jack must track down the still-beating heart of Jones. But he won\u2019t do it alone: Will Turner and Elizabeth Swann are drawn back into another one of his perilous quests\u2014assuming they can evade execution for aiding a pirate.",
+            "overview": "Captain Jack Sparrow’s got a blood debt to pay: he owes his soul to the legendary Davy Jones, ghastly Ruler of the Ocean Depths. To escape eternal servitude aboard the Flying Dutchman, ever-crafty Jack must track down the still-beating heart of Jones. But he won’t do it alone: Will Turner and Elizabeth Swann are drawn back into another one of his perilous quests—assuming they can evade execution for aiding a pirate.",
             "poster_path": "/uXEqmloGyP7UXAiphJUu2v2pcuE.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2451,7 +2450,7 @@
             "id": 400155,
             "title": "Hotel Transylvania 3: Summer Vacation",
             "original_title": "Hotel Transylvania 3: Summer Vacation",
-            "overview": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship\u2019s captain, Ericka, who\u2019s secretly a descendant of Abraham Van Helsing, the notorious monster slayer.",
+            "overview": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship’s captain, Ericka, who’s secretly a descendant of Abraham Van Helsing, the notorious monster slayer.",
             "poster_path": "/lzE5BwGQea1nek7TPXUuC5AZ6rq.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2465,8 +2464,8 @@
             "release_date": "2018-06-28",
             "softcore": false,
             "video": false,
-            "vote_average": 6.845,
-            "vote_count": 4756
+            "vote_average": 6.846,
+            "vote_count": 4755
         },
         {
             "adult": false,
@@ -2487,8 +2486,8 @@
             "release_date": "2025-05-17",
             "softcore": false,
             "video": false,
-            "vote_average": 7.191,
-            "vote_count": 2233
+            "vote_average": 7.192,
+            "vote_count": 2231
         },
         {
             "adult": false,
@@ -2510,7 +2509,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 6.366,
-            "vote_count": 8437
+            "vote_count": 8436
         },
         {
             "adult": false,
@@ -2553,7 +2552,7 @@
             "release_date": "2016-06-16",
             "softcore": false,
             "video": false,
-            "vote_average": 7.0,
+            "vote_average": 7.043,
             "vote_count": 12763
         },
         {
@@ -2582,8 +2581,8 @@
             "adult": false,
             "backdrop_path": "/yImmxRokQ48PD49ughXdpKTAsAU.jpg",
             "id": 644092,
-            "title": "Finding \u02bbOhana",
-            "original_title": "Finding \u02bbOhana",
+            "title": "Finding ʻOhana",
+            "original_title": "Finding ʻOhana",
             "overview": "Two Brooklyn siblings' summer in a rural Oahu town takes an exciting turn when a journal pointing to long-lost treasure sets them on an adventure, leading them to reconnect with their Hawaiian heritage.",
             "poster_path": "/tTWl37oAYRXS3D5mEHmjveXXyrN.jpg",
             "media_type": "movie",

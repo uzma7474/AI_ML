@@ -1,6 +1,5 @@
 {
-    "id": 1315772,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
         "belongs_to_collection": {
@@ -76,12 +75,12 @@
             {
                 "english_name": "Vietnamese",
                 "iso_639_1": "vi",
-                "name": "Ti\u1ebfng Vi\u1ec7t"
+                "name": "Tiếng Việt"
             },
             {
                 "english_name": "Spanish",
                 "iso_639_1": "es",
-                "name": "Espa\u00f1ol"
+                "name": "Español"
             }
         ],
         "status": "Released",
@@ -966,8 +965,8 @@
             "gender": 0,
             "id": 6329676,
             "known_for_department": "Art",
-            "name": "Lo\u00efc Rastout",
-            "original_name": "Lo\u00efc Rastout",
+            "name": "Loïc Rastout",
+            "original_name": "Loïc Rastout",
             "popularity": 0.2584,
             "profile_path": null,
             "credit_id": "6a4b4a267d6d07e96d79887e",
@@ -1330,8 +1329,8 @@
             "gender": 0,
             "id": 4016235,
             "known_for_department": "Art",
-            "name": "L\u00e9a Cousty",
-            "original_name": "L\u00e9a Cousty",
+            "name": "Léa Cousty",
+            "original_name": "Léa Cousty",
             "popularity": 0.306,
             "profile_path": null,
             "credit_id": "6a4c15bcaab5582f7f4d5c4e",
@@ -1434,8 +1433,8 @@
             "gender": 0,
             "id": 1596677,
             "known_for_department": "Directing",
-            "name": "R\u00e9mi Godin",
-            "original_name": "R\u00e9mi Godin",
+            "name": "Rémi Godin",
+            "original_name": "Rémi Godin",
             "popularity": 0.295,
             "profile_path": null,
             "credit_id": "6a4c16ea7b59c849d5103b21",
@@ -1486,8 +1485,8 @@
             "gender": 0,
             "id": 6330948,
             "known_for_department": "Art",
-            "name": "St\u00e9phane Lapuss",
-            "original_name": "St\u00e9phane Lapuss",
+            "name": "Stéphane Lapuss",
+            "original_name": "Stéphane Lapuss",
             "popularity": 0.2682,
             "profile_path": null,
             "credit_id": "6a4c1760ab07cc0cd64d5cfa",
@@ -1499,8 +1498,8 @@
             "gender": 2,
             "id": 1261458,
             "known_for_department": "Directing",
-            "name": "R\u00e8mi Zaarour",
-            "original_name": "R\u00e8mi Zaarour",
+            "name": "Rèmi Zaarour",
+            "original_name": "Rèmi Zaarour",
             "popularity": 0.4635,
             "profile_path": null,
             "credit_id": "6a4c177ba1f397e1615aa989",
@@ -1512,8 +1511,8 @@
             "gender": 0,
             "id": 2001564,
             "known_for_department": "Visual Effects",
-            "name": "Pierre-Fran\u00e7ois Duhamel",
-            "original_name": "Pierre-Fran\u00e7ois Duhamel",
+            "name": "Pierre-François Duhamel",
+            "original_name": "Pierre-François Duhamel",
             "popularity": 0.2905,
             "profile_path": null,
             "credit_id": "6a4dcd2aa2c576c8934ce770",
@@ -1729,7 +1728,7 @@
             "id": 991494,
             "title": "The SpongeBob Movie: Search for SquarePants",
             "original_title": "The SpongeBob Movie: Search for SquarePants",
-            "overview": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman \u2013 a mysterious swashbuckling ghost pirate \u2013 on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before.",
+            "overview": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman – a mysterious swashbuckling ghost pirate – on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before.",
             "poster_path": "/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -1769,7 +1768,7 @@
             "softcore": false,
             "video": false,
             "vote_average": 7.438,
-            "vote_count": 4195
+            "vote_count": 4194
         },
         {
             "adult": false,
@@ -1964,6 +1963,29 @@
         },
         {
             "adult": false,
+            "backdrop_path": "/xXY4XV7hhOH7QDVLb7yGU9n0YiE.jpg",
+            "id": 199753,
+            "title": "Tom and Jerry's Giant Adventure",
+            "original_title": "Tom and Jerry's Giant Adventure",
+            "overview": "Tom And Jerry are among the last animals living in Storybook Town, a fairy tale-inspired theme park \"where dreams come true, if you believe.\"",
+            "poster_path": "/pwMfAavFAysc9cQELGerQErmQhE.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                16,
+                35,
+                10751,
+                14
+            ],
+            "popularity": 3.6157,
+            "release_date": "2013-08-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.9,
+            "vote_count": 84
+        },
+        {
+            "adult": false,
             "backdrop_path": "/7jhCBakn96BcRpjQfFyMZdnrKEY.jpg",
             "id": 20694,
             "title": "Rugrats Go Wild",
@@ -1988,26 +2010,27 @@
         },
         {
             "adult": false,
-            "backdrop_path": "/xXY4XV7hhOH7QDVLb7yGU9n0YiE.jpg",
-            "id": 199753,
-            "title": "Tom and Jerry's Giant Adventure",
-            "original_title": "Tom and Jerry's Giant Adventure",
-            "overview": "Tom And Jerry are among the last animals living in Storybook Town, a fairy tale-inspired theme park \"where dreams come true, if you believe.\"",
-            "poster_path": "/pwMfAavFAysc9cQELGerQErmQhE.jpg",
+            "backdrop_path": "/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
+            "id": 832502,
+            "title": "The Monkey King",
+            "original_title": "The Monkey King",
+            "overview": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods — and his own ego — along the way.",
+            "poster_path": "/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
             "media_type": "movie",
             "original_language": "en",
             "genre_ids": [
                 16,
-                35,
+                14,
+                12,
                 10751,
-                14
+                35
             ],
-            "popularity": 3.6157,
-            "release_date": "2013-08-04",
+            "popularity": 5.5279,
+            "release_date": "2023-07-30",
             "softcore": false,
             "video": false,
-            "vote_average": 5.9,
-            "vote_count": 84
+            "vote_average": 6.5,
+            "vote_count": 354
         },
         {
             "adult": false,
@@ -2032,30 +2055,6 @@
             "video": false,
             "vote_average": 7.767,
             "vote_count": 2066
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/jDjmnEuNUfWHg8rbW6u8mylkcO0.jpg",
-            "id": 832502,
-            "title": "The Monkey King",
-            "original_title": "The Monkey King",
-            "overview": "A stick-wielding monkey teams with a young girl on an epic quest for immortality, battling demons, dragons, gods \u2014 and his own ego \u2014 along the way.",
-            "poster_path": "/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                16,
-                14,
-                12,
-                10751,
-                35
-            ],
-            "popularity": 5.5279,
-            "release_date": "2023-07-30",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.5,
-            "vote_count": 354
         },
         {
             "adult": false,
@@ -2125,8 +2124,8 @@
             "release_date": "2017-03-23",
             "softcore": false,
             "video": false,
-            "vote_average": 6.362,
-            "vote_count": 1577
+            "vote_average": 6.359,
+            "vote_count": 1576
         },
         {
             "adult": false,

@@ -1,6 +1,5 @@
 {
-    "id": 1339713,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/rZfmzpixLKLR3Hg2u0WgC7XLFl8.jpg",
         "belongs_to_collection": null,
@@ -74,11 +73,11 @@
             }
         ],
         "status": "Released",
-        "tagline": "Be careful who you wish for\u2026",
+        "tagline": "Be careful who you wish for…",
         "title": "Obsession",
         "video": false,
-        "vote_average": 8.23,
-        "vote_count": 4358
+        "vote_average": 8.229,
+        "vote_count": 4351
     },
     "cast": [
         {
@@ -750,9 +749,9 @@
             "original_name": "Curry Barker",
             "popularity": 3.5449,
             "profile_path": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg",
-            "credit_id": "66ce3ce46f680bc91897d416",
-            "department": "Writing",
-            "job": "Writer"
+            "credit_id": "66ce3c9dd8f4fa10a363a57c",
+            "department": "Directing",
+            "job": "Director"
         },
         {
             "adult": false,
@@ -763,9 +762,9 @@
             "original_name": "Curry Barker",
             "popularity": 3.5449,
             "profile_path": "/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg",
-            "credit_id": "66ce3c9dd8f4fa10a363a57c",
-            "department": "Directing",
-            "job": "Director"
+            "credit_id": "66ce3ce46f680bc91897d416",
+            "department": "Writing",
+            "job": "Writer"
         },
         {
             "adult": false,
@@ -2046,7 +2045,7 @@
             "id": 814889,
             "title": "Never Let Go",
             "original_title": "Never Let Go",
-            "overview": "As an evil takes over the world beyond their front doorstep, the only protection for a mother and her twin sons is their house and their family\u2019s protective bond.",
+            "overview": "As an evil takes over the world beyond their front doorstep, the only protection for a mother and her twin sons is their house and their family’s protective bond.",
             "poster_path": "/iwUoM3y77fov7bKyFMwpGMzRHyn.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -2081,27 +2080,6 @@
             "video": false,
             "vote_average": 6.843,
             "vote_count": 585
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/qkEnklEGDFy4TRVhuHFn2DI2BP6.jpg",
-            "id": 930600,
-            "title": "The Deliverance",
-            "original_title": "The Deliverance",
-            "overview": "Ebony Jackson, a struggling single mother fighting her personal demons, moves her family into a new home for a fresh start. But when strange occurrences inside the home raise the suspicions of Child Protective Services and threaten to tear the family apart, Ebony soon finds herself locked in a battle for her life and the souls of her children.",
-            "poster_path": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                53
-            ],
-            "popularity": 4.6479,
-            "release_date": "2024-08-16",
-            "softcore": false,
-            "video": false,
-            "vote_average": 5.994,
-            "vote_count": 573
         },
         {
             "adult": false,
@@ -2147,45 +2125,24 @@
         },
         {
             "adult": false,
-            "backdrop_path": "/da1mXvCrQrFcw6BxovCavBFbIvz.jpg",
-            "id": 1251717,
-            "title": "Vicious",
-            "original_title": "Vicious",
-            "overview": "When Polly receives a mysterious box, it comes with one rule: place inside something she needs, something she hates, and something she loves. If she doesn\u2019t obey, it will consume everything\u2014and everyone\u2014she\u2019s ever known.",
-            "poster_path": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
+            "backdrop_path": "/qkEnklEGDFy4TRVhuHFn2DI2BP6.jpg",
+            "id": 930600,
+            "title": "The Deliverance",
+            "original_title": "The Deliverance",
+            "overview": "Ebony Jackson, a struggling single mother fighting her personal demons, moves her family into a new home for a fresh start. But when strange occurrences inside the home raise the suspicions of Child Protective Services and threaten to tear the family apart, Ebony soon finds herself locked in a battle for her life and the souls of her children.",
+            "poster_path": "/og1FteMFRInoQnlZeWqEn8XpXHh.jpg",
             "media_type": "movie",
             "original_language": "en",
             "genre_ids": [
                 27,
                 53
             ],
-            "popularity": 4.7756,
-            "release_date": "2025-08-06",
+            "popularity": 4.6479,
+            "release_date": "2024-08-16",
             "softcore": false,
             "video": false,
-            "vote_average": 6.0,
-            "vote_count": 281
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/jw6ASGRT2gi8EjCImpGtbiJ9NQ9.jpg",
-            "id": 632357,
-            "title": "The Unholy",
-            "original_title": "The Unholy",
-            "overview": "Alice is a young hearing-impaired girl who, after a supposed visitation from the Virgin Mary, is inexplicably able to hear, speak and heal the sick. As word spreads and people from near and far flock to witness her miracles, a disgraced journalist hoping to revive his career visits the small New England town to investigate. When terrifying events begin to happen all around, he starts to question if these phenomena are the works of the Virgin Mary or something much more sinister.",
-            "poster_path": "/bShgiEQoPnWdw4LBrYT5u18JF34.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                9648
-            ],
-            "popularity": 9.9572,
-            "release_date": "2021-03-31",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.547,
-            "vote_count": 2271
+            "vote_average": 5.994,
+            "vote_count": 573
         },
         {
             "adult": false,
@@ -2210,6 +2167,27 @@
         },
         {
             "adult": false,
+            "backdrop_path": "/i9oyhCYxIYH2082J0Rc3a3jQjRB.jpg",
+            "id": 91586,
+            "title": "Insidious: Chapter 2",
+            "original_title": "Insidious: Chapter 2",
+            "overview": "The haunted Lambert family seeks to uncover the mysterious childhood secret that has left them dangerously connected to the spirit world.",
+            "poster_path": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "popularity": 11.0831,
+            "release_date": "2013-09-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.685,
+            "vote_count": 4650
+        },
+        {
+            "adult": false,
             "backdrop_path": "/14ZaCEaHGe1wgGCbQaKAPp4YdWe.jpg",
             "id": 571384,
             "title": "Come Play",
@@ -2231,34 +2209,75 @@
         },
         {
             "adult": false,
-            "backdrop_path": "/w6OKe2d54o9CUnCGBgUmvDT8loU.jpg",
-            "id": 39929,
-            "title": "Hello Mary Lou: Prom Night II",
-            "original_title": "Hello Mary Lou: Prom Night II",
-            "overview": "When Hamilton High\u2019s Prom Queen of 1957, Mary Lou Maloney, is killed by her jilted boyfriend, she comes back for revenge thirty years later.",
-            "poster_path": "/9mBMhOieTGqnsDpAW3AKQ3M7eDe.jpg",
+            "backdrop_path": "/vTsEz34qxqBDOxVNdqC1bXNlL3X.jpg",
+            "id": 11033,
+            "title": "Dressed to Kill",
+            "original_title": "Dressed to Kill",
+            "overview": "After witnessing a mysterious woman brutally slay a homemaker, prostitute Liz Blake finds herself trapped in a dangerous situation. While the police thinks she is the murderer, the real killer is intent on silencing her only witness.",
+            "poster_path": "/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                53,
+                9648,
+                27
+            ],
+            "popularity": 5.1431,
+            "release_date": "1980-07-25",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.956,
+            "vote_count": 1134
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/rhuEN18ZimDOva3guaWZA4hYgLB.jpg",
+            "id": 1309083,
+            "title": "Dolly",
+            "original_title": "Dolly",
+            "overview": "Young Macy is abducted by a deranged, monstrous figure who wants to raise her as its child.",
+            "poster_path": "/oJJquv1sg5XMTIyNHxEm0KLo696.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27
+            ],
+            "popularity": 19.4975,
+            "release_date": "2026-03-06",
+            "softcore": false,
+            "video": false,
+            "vote_average": 5.826,
+            "vote_count": 192
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/da1mXvCrQrFcw6BxovCavBFbIvz.jpg",
+            "id": 1251717,
+            "title": "Vicious",
+            "original_title": "Vicious",
+            "overview": "When Polly receives a mysterious box, it comes with one rule: place inside something she needs, something she hates, and something she loves. If she doesn’t obey, it will consume everything—and everyone—she’s ever known.",
+            "poster_path": "/shKGDGrwqmc9x2aTJcQszoXinq0.jpg",
             "media_type": "movie",
             "original_language": "en",
             "genre_ids": [
                 27,
-                14,
                 53
             ],
-            "popularity": 3.3346,
-            "release_date": "1987-10-16",
+            "popularity": 4.7756,
+            "release_date": "2025-08-06",
             "softcore": false,
             "video": false,
-            "vote_average": 6.097,
-            "vote_count": 221
+            "vote_average": 6.0,
+            "vote_count": 281
         },
         {
             "adult": false,
-            "backdrop_path": "/jEt4V0Qb3g8frTl2MOwPORZthVH.jpg",
-            "id": 1160003,
-            "title": "Night of the Hunted",
-            "original_title": "Night of the Hunted",
-            "overview": "When an unsuspecting woman stops at a remote gas station in the dead of night, she's made the plaything of a sociopath sniper with a secret vendetta. To survive, she must not only dodge his bullets and fight for her life, but also figure out who wants her dead and why.",
-            "poster_path": "/84YOsylmgr181BHrTKlmaKs8IzV.jpg",
+            "backdrop_path": "/p26c040MErns7DJYhisa1CpVB5i.jpg",
+            "id": 423108,
+            "title": "The Conjuring: The Devil Made Me Do It",
+            "original_title": "The Conjuring: The Devil Made Me Do It",
+            "overview": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files. The fight for the soul of a young boy takes them beyond anything they'd ever seen before, to mark the first time in U.S. history that a murder suspect would claim demonic possession as a defense.",
+            "poster_path": "/xbSuFiJbbBWCkyCCKIMfuDCA4yV.jpg",
             "media_type": "movie",
             "original_language": "en",
             "genre_ids": [
@@ -2266,138 +2285,12 @@
                 9648,
                 53
             ],
-            "popularity": 3.6709,
-            "release_date": "2023-10-12",
+            "popularity": 19.0326,
+            "release_date": "2021-05-25",
             "softcore": false,
             "video": false,
-            "vote_average": 6.024,
-            "vote_count": 187
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/i9oyhCYxIYH2082J0Rc3a3jQjRB.jpg",
-            "id": 91586,
-            "title": "Insidious: Chapter 2",
-            "original_title": "Insidious: Chapter 2",
-            "overview": "The haunted Lambert family seeks to uncover the mysterious childhood secret that has left them dangerously connected to the spirit world.",
-            "poster_path": "/w5JjiB3O1CLDXbTJe1QpU5RHmlU.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                53
-            ],
-            "popularity": 11.0831,
-            "release_date": "2013-09-12",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.684,
-            "vote_count": 4651
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
-            "id": 1368314,
-            "title": "Passenger",
-            "original_title": "Passenger",
-            "overview": "After a young couple witnesses a gruesome highway accident, they soon realize they did not leave the crash scene alone, as a demonic presence called the Passenger that won't stop until it claims them both turns their van life adventure into a nightmare.",
-            "poster_path": "/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                53
-            ],
-            "popularity": 39.4296,
-            "release_date": "2026-05-20",
-            "softcore": false,
-            "video": false,
-            "vote_average": 7.311,
-            "vote_count": 700
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/wfCdJ0MD1hYJzlaHulolNw5pYtR.jpg",
-            "id": 23827,
-            "title": "Paranormal Activity",
-            "original_title": "Paranormal Activity",
-            "overview": "After a young, middle-class couple moves into what seems like a typical suburban house, they become increasingly disturbed by a presence that may or may not be demonic but is certainly the most active in the middle of the night.",
-            "poster_path": "/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                9648
-            ],
-            "popularity": 8.6049,
-            "release_date": "2007-09-14",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.057,
-            "vote_count": 5516
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/i2GVEvltEu3BXn5crBSxgKuTaca.jpg",
-            "id": 614479,
-            "title": "Insidious: The Red Door",
-            "original_title": "Insidious: The Red Door",
-            "overview": "To put their demons to rest once and for all, Josh Lambert and a college-aged Dalton Lambert must go deeper into The Further than ever before, facing their family's dark past and a host of new and more horrifying terrors that lurk behind the red door.",
-            "poster_path": "/d07phJqCx6z5wILDYqkyraorDPi.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                53
-            ],
-            "popularity": 15.3658,
-            "release_date": "2023-07-05",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.512,
-            "vote_count": 2030
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/6Rjsm5khNaYa4Gnw4iHnGX2E34T.jpg",
-            "id": 1063877,
-            "title": "Don't Move",
-            "original_title": "Don't Move",
-            "overview": "A grieving woman in a secluded forest encounters a killer who injects her with a paralytic drug. As her body shuts down, her fight for survival begins.",
-            "poster_path": "/cRDJxdnRb7ikKd6fVJTrGeaL34v.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                53
-            ],
-            "popularity": 5.8265,
-            "release_date": "2024-10-24",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.316,
-            "vote_count": 1034
-        },
-        {
-            "adult": false,
-            "backdrop_path": "/k3xS5HuixDQXRFg4eX9vLohuGjP.jpg",
-            "id": 1162858,
-            "title": "The Other",
-            "original_title": "The Other",
-            "overview": "Unable to conceive, a couple seeks to build a family with a young orphan, survivor of tragic childhood. But their act of love turns to horror when they realize the violence in their foster's past has returned to destroy the new family.",
-            "poster_path": "/kE6FV8Lc9Aqir6OlgaNgnbFcy9E.jpg",
-            "media_type": "movie",
-            "original_language": "en",
-            "genre_ids": [
-                27,
-                53
-            ],
-            "popularity": 3.7283,
-            "release_date": "2025-04-26",
-            "softcore": false,
-            "video": false,
-            "vote_average": 6.167,
-            "vote_count": 66
+            "vote_average": 7.344,
+            "vote_count": 6632
         },
         {
             "adult": false,
@@ -2423,45 +2316,150 @@
         },
         {
             "adult": false,
-            "backdrop_path": "/m1GLbZXi5pmLE3nvKbnB7GGl5jo.jpg",
-            "id": 1089123,
-            "title": "Daddy's Head",
-            "original_title": "Daddy's Head",
-            "overview": "A boy and his stepmother fear for their safety after an eerie creature resembling the boy's recently deceased father visits them.",
-            "poster_path": "/nEWbEBs8BalwasA4Un8rll3kauT.jpg",
+            "backdrop_path": "/lZ3vcm5HtPX8BeHs4axZABJrYJa.jpg",
+            "id": 1426297,
+            "title": "Play Dead",
+            "original_title": "Play Dead",
+            "overview": "A woman wakes up injured in a basement surrounded by corpses. To survive, she pretends to be dead while a grotesque ritual unfolds in the house above.",
+            "poster_path": "/ixWeYfvXT9AbfM0QPb9kwbVLbLV.jpg",
             "media_type": "movie",
             "original_language": "en",
             "genre_ids": [
                 27
             ],
-            "popularity": 4.571,
-            "release_date": "2024-09-22",
+            "popularity": 5.9648,
+            "release_date": "2025-03-29",
             "softcore": false,
             "video": false,
-            "vote_average": 5.937,
-            "vote_count": 158
+            "vote_average": 6.25,
+            "vote_count": 72
         },
         {
             "adult": false,
-            "backdrop_path": "/vTsEz34qxqBDOxVNdqC1bXNlL3X.jpg",
-            "id": 11033,
-            "title": "Dressed to Kill",
-            "original_title": "Dressed to Kill",
-            "overview": "After witnessing a mysterious woman brutally slay a homemaker, prostitute Liz Blake finds herself trapped in a dangerous situation. While the police thinks she is the murderer, the real killer is intent on silencing her only witness.",
-            "poster_path": "/oy1m5dd44foNrxV8U9l6Walx82V.jpg",
+            "backdrop_path": "/jw6ASGRT2gi8EjCImpGtbiJ9NQ9.jpg",
+            "id": 632357,
+            "title": "The Unholy",
+            "original_title": "The Unholy",
+            "overview": "Alice is a young hearing-impaired girl who, after a supposed visitation from the Virgin Mary, is inexplicably able to hear, speak and heal the sick. As word spreads and people from near and far flock to witness her miracles, a disgraced journalist hoping to revive his career visits the small New England town to investigate. When terrifying events begin to happen all around, he starts to question if these phenomena are the works of the Virgin Mary or something much more sinister.",
+            "poster_path": "/bShgiEQoPnWdw4LBrYT5u18JF34.jpg",
             "media_type": "movie",
             "original_language": "en",
             "genre_ids": [
-                53,
-                9648,
-                27
+                27,
+                9648
             ],
-            "popularity": 5.1431,
-            "release_date": "1980-07-25",
+            "popularity": 9.9572,
+            "release_date": "2021-03-31",
             "softcore": false,
             "video": false,
-            "vote_average": 6.956,
-            "vote_count": 1134
+            "vote_average": 6.547,
+            "vote_count": 2271
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
+            "id": 1368314,
+            "title": "Passenger",
+            "original_title": "Passenger",
+            "overview": "After a young couple witnesses a gruesome highway accident, they soon realize they did not leave the crash scene alone, as a demonic presence called the Passenger that won't stop until it claims them both turns their van life adventure into a nightmare.",
+            "poster_path": "/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "popularity": 39.4296,
+            "release_date": "2026-05-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.311,
+            "vote_count": 698
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/jEt4V0Qb3g8frTl2MOwPORZthVH.jpg",
+            "id": 1160003,
+            "title": "Night of the Hunted",
+            "original_title": "Night of the Hunted",
+            "overview": "When an unsuspecting woman stops at a remote gas station in the dead of night, she's made the plaything of a sociopath sniper with a secret vendetta. To survive, she must not only dodge his bullets and fight for her life, but also figure out who wants her dead and why.",
+            "poster_path": "/84YOsylmgr181BHrTKlmaKs8IzV.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27,
+                9648,
+                53
+            ],
+            "popularity": 3.6709,
+            "release_date": "2023-10-12",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.024,
+            "vote_count": 187
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/wfCdJ0MD1hYJzlaHulolNw5pYtR.jpg",
+            "id": 23827,
+            "title": "Paranormal Activity",
+            "original_title": "Paranormal Activity",
+            "overview": "After a young, middle-class couple moves into what seems like a typical suburban house, they become increasingly disturbed by a presence that may or may not be demonic but is certainly the most active in the middle of the night.",
+            "poster_path": "/tmclkEpjeo4Zu564gf3KrwIOuKw.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27,
+                9648
+            ],
+            "popularity": 8.6049,
+            "release_date": "2007-09-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.057,
+            "vote_count": 5516
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/6Rjsm5khNaYa4Gnw4iHnGX2E34T.jpg",
+            "id": 1063877,
+            "title": "Don't Move",
+            "original_title": "Don't Move",
+            "overview": "A grieving woman in a secluded forest encounters a killer who injects her with a paralytic drug. As her body shuts down, her fight for survival begins.",
+            "poster_path": "/cRDJxdnRb7ikKd6fVJTrGeaL34v.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "popularity": 5.8265,
+            "release_date": "2024-10-24",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.316,
+            "vote_count": 1034
+        },
+        {
+            "adult": false,
+            "backdrop_path": "/i2GVEvltEu3BXn5crBSxgKuTaca.jpg",
+            "id": 614479,
+            "title": "Insidious: The Red Door",
+            "original_title": "Insidious: The Red Door",
+            "overview": "To put their demons to rest once and for all, Josh Lambert and a college-aged Dalton Lambert must go deeper into The Further than ever before, facing their family's dark past and a host of new and more horrifying terrors that lurk behind the red door.",
+            "poster_path": "/d07phJqCx6z5wILDYqkyraorDPi.jpg",
+            "media_type": "movie",
+            "original_language": "en",
+            "genre_ids": [
+                27,
+                53
+            ],
+            "popularity": 15.3658,
+            "release_date": "2023-07-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.512,
+            "vote_count": 2030
         }
     ]
 }

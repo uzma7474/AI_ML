@@ -1,6 +1,5 @@
 {
-    "id": 1275779,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/flxau5Iu7bChQHsESqvGZ3FQRaI.jpg",
         "belongs_to_collection": null,
@@ -59,20 +58,20 @@
             {
                 "english_name": "Russian",
                 "iso_639_1": "ru",
-                "name": "P\u0443\u0441\u0441\u043a\u0438\u0439"
+                "name": "Pусский"
             },
             {
                 "english_name": "Korean",
                 "iso_639_1": "ko",
-                "name": "\ud55c\uad6d\uc5b4/\uc870\uc120\ub9d0"
+                "name": "한국어/조선말"
             }
         ],
         "status": "Released",
         "tagline": "We deserve to know.",
         "title": "Disclosure Day",
         "video": false,
-        "vote_average": 7.429,
-        "vote_count": 2459
+        "vote_average": 7.424,
+        "vote_count": 2446
     },
     "cast": [
         {
@@ -803,8 +802,8 @@
             "gender": 2,
             "id": 492,
             "known_for_department": "Camera",
-            "name": "Janusz Kami\u0144ski",
-            "original_name": "Janusz Kami\u0144ski",
+            "name": "Janusz Kamiński",
+            "original_name": "Janusz Kamiński",
             "popularity": 0.7748,
             "profile_path": "/5yURZbwMmhiXXlvDmRdz4V14Ufs.jpg",
             "credit_id": "678947371d4c91f6ac978433",
@@ -1700,8 +1699,8 @@
             "gender": 0,
             "id": 4317895,
             "known_for_department": "Visual Effects",
-            "name": "Dami\u00e1n Babbaro",
-            "original_name": "Dami\u00e1n Babbaro",
+            "name": "Damián Babbaro",
+            "original_name": "Damián Babbaro",
             "popularity": 0.2914,
             "profile_path": null,
             "credit_id": "6a2a0c8cdc1a444ec4af8ce6",
@@ -3423,7 +3422,7 @@
             "release_date": "2026-01-19",
             "softcore": false,
             "video": false,
-            "vote_average": 7.097,
+            "vote_average": 7.094,
             "vote_count": 1549
         },
         {
@@ -3432,7 +3431,7 @@
             "id": 1086260,
             "title": "The Astronaut",
             "original_title": "The Astronaut",
-            "overview": "After returning from her first space mission, astronaut Sam Walker is placed under NASA\u2019s care at a high security house for rehabilitation and medical testing. However, when disturbing occurrences begin happening around the property, she fears that something extraterrestrial has followed her back to Earth",
+            "overview": "After returning from her first space mission, astronaut Sam Walker is placed under NASA’s care at a high security house for rehabilitation and medical testing. However, when disturbing occurrences begin happening around the property, she fears that something extraterrestrial has followed her back to Earth",
             "poster_path": "/souvvkJHYhztC1UqZ8lEVUiJa3J.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3719,7 +3718,7 @@
             "id": 618354,
             "title": "Superman: Man of Tomorrow",
             "original_title": "Superman: Man of Tomorrow",
-            "overview": "It\u2019s the dawn of a new age of heroes, and Metropolis has just met its first. But as Daily Planet intern Clark Kent \u2013 working alongside reporter Lois Lane \u2013 secretly wields his alien powers of flight, super-strength and x-ray vision in the battle for good, there\u2019s even greater trouble on the horizon.",
+            "overview": "It’s the dawn of a new age of heroes, and Metropolis has just met its first. But as Daily Planet intern Clark Kent – working alongside reporter Lois Lane – secretly wields his alien powers of flight, super-strength and x-ray vision in the battle for good, there’s even greater trouble on the horizon.",
             "poster_path": "/n9GtiJiBETVFayQy7YnVdF9AucU.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -3754,8 +3753,8 @@
             "release_date": "2012-02-01",
             "softcore": false,
             "video": false,
-            "vote_average": 6.864,
-            "vote_count": 5847
+            "vote_average": 6.863,
+            "vote_count": 5846
         },
         {
             "adult": false,

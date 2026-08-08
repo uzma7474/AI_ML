@@ -1,6 +1,5 @@
 {
-    "id": 1481343,
-    "details": {
+    "movie": {
         "adult": false,
         "backdrop_path": "/se8LfmZYFiNerF6U7zMUKePV0vE.jpg",
         "belongs_to_collection": null,
@@ -65,15 +64,15 @@
             {
                 "english_name": "Thai",
                 "iso_639_1": "th",
-                "name": "\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22"
+                "name": "ภาษาไทย"
             }
         ],
         "status": "Released",
         "tagline": "Paradise has an appetite.",
         "title": "The Devil's Mouth",
         "video": false,
-        "vote_average": 6.5,
-        "vote_count": 482
+        "vote_average": 6.538,
+        "vote_count": 481
     },
     "cast": [
         {
@@ -166,7 +165,7 @@
             "id": 521673,
             "known_for_department": "Acting",
             "name": "Sahajak Boonthanakit",
-            "original_name": "\u0e2a\u0e2b\u0e08\u0e31\u0e01\u0e23 \u0e1a\u0e38\u0e0d\u0e18\u0e19\u0e01\u0e34\u0e08",
+            "original_name": "สหจักร บุญธนกิจ",
             "popularity": 1.6403,
             "profile_path": "/a36MI02S0f11bJZjBoxkZTsUDAK.jpg",
             "cast_id": 28,
@@ -585,7 +584,7 @@
             "id": 9392,
             "title": "The Descent",
             "original_title": "The Descent",
-            "overview": "After a personal tragedy, Sarah joins her friends on a caving expedition in the Appalachian Mountains. But when a rockfall traps them deep underground, their adventure turns into a nightmare. As they search for a way out, the group discovers they are not alone\u2014lurking in the darkness are savage, cave-dwelling creatures. With rising tension and dwindling trust, the women must fight to survive against both the predators and each other.",
+            "overview": "After a personal tragedy, Sarah joins her friends on a caving expedition in the Appalachian Mountains. But when a rockfall traps them deep underground, their adventure turns into a nightmare. As they search for a way out, the group discovers they are not alone—lurking in the darkness are savage, cave-dwelling creatures. With rising tension and dwindling trust, the women must fight to survive against both the predators and each other.",
             "poster_path": "/mxFPI4KYBk5ri9cPteIS8jiDFgj.jpg",
             "media_type": "movie",
             "original_language": "en",
@@ -949,7 +948,7 @@
             "id": 514847,
             "title": "The Hunt",
             "original_title": "The Hunt",
-            "overview": "Twelve strangers wake up in a clearing. They don't know where they are\u2014or how they got there. In the shadow of a dark internet conspiracy theory, ruthless elitists gather at a remote location to hunt humans for sport. But their master plan is about to be derailed when one of the hunted turns the tables on her pursuers.",
+            "overview": "Twelve strangers wake up in a clearing. They don't know where they are—or how they got there. In the shadow of a dark internet conspiracy theory, ruthless elitists gather at a remote location to hunt humans for sport. But their master plan is about to be derailed when one of the hunted turns the tables on her pursuers.",
             "poster_path": "/wxPhn4ef1EAo5njxwBkAEVrlJJG.jpg",
             "media_type": "movie",
             "original_language": "en",
