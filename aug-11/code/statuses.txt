@@ -1,0 +1,18 @@
+MOCK INTEGRATION LOGS - SUCCESS AND FAILURE FLOWS
+============================================================
+
+SUCCESS FLOWS
+------------------------------------------------------------
+Flow 1: SiteId=SITE100, CustomerId=CUST200, SourceSystem=ORDER_PORTAL, TargetSystem=WAREHOUSE_SYSTEM, EventType=ORDER_CREATE
+Flow 2: SiteId=SITE101, CustomerId=CUST201, SourceSystem=CUSTOMER_PLATFORM, TargetSystem=ORDER_MANAGEMENT, EventType=ORDER_UPDATE
+Flow 4: SiteId=SITE103, CustomerId=CUST203, SourceSystem=PARTNER_GATEWAY, TargetSystem=INVENTORY_SYSTEM, EventType=INVENTORY_UPDATE
+Flow 6: SiteId=SITE105, CustomerId=CUST205, SourceSystem=ORDER_PORTAL, TargetSystem=SHIPPING_SYSTEM, EventType=DELIVERY_UPDATE
+Flow 8: SiteId=SITE107, CustomerId=CUST207, SourceSystem=PARTNER_GATEWAY, TargetSystem=ORDER_MANAGEMENT, EventType=ORDER_CONFIRM
+Flow 10: SiteId=SITE109, CustomerId=CUST209, SourceSystem=SALES_SYSTEM, TargetSystem=SHIPPING_SYSTEM, EventType=ORDER_UPDATE
+
+FAILURE FLOWS
+------------------------------------------------------------
+Flow 3: SiteId=SITE102, CustomerId=CUST202, SourceSystem=ECOMMERCE_SYSTEM, TargetSystem=FULFILLMENT_SYSTEM, EventType=SHIPMENT_CREATE
+Flow 5: SiteId=SITE104, CustomerId=CUST204, SourceSystem=SALES_SYSTEM, TargetSystem=WAREHOUSE_SYSTEM, EventType=ORDER_CANCEL
+Flow 7: SiteId=SITE106, CustomerId=CUST206, SourceSystem=CUSTOMER_PLATFORM, TargetSystem=FULFILLMENT_SYSTEM, EventType=BOOKING_UPDATE
+Flow 9: SiteId=SITE108, CustomerId=CUST208, SourceSystem=ECOMMERCE_SYSTEM, TargetSystem=WAREHOUSE_SYSTEM, EventType=ORDER_CREATE
