@@ -85,7 +85,10 @@ Directors: {', '.join(directors)}
         "title": movie['title'],
         "language": movie['original_language'],
         "director": ', '.join(directors),
-        "poster": movie['poster_path']
+        "poster": movie['poster_path'],
+        "genres": genres,
+        "keywords": keywords,
+        "overview": overview
     }
 
     # convert the movie document in Document format to get inserted into chroma db
