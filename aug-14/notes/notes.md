@@ -1,0 +1,21 @@
+# recommedation system
+
+- popularity-based recommendation
+  - recommend the items which are most popular
+  - based on ratings, views etc.
+  - not user specific
+  - simplest to implement
+- collaborative filtering
+  - popular techinque used by many organizations
+  - recommend the items based on similar users/items
+  - ways to implement
+    - using classic machine learing
+    - using deep learning
+      - optionally use the big data technologies like hadoop, spark etc.
+- content-based
+  - recommend the items based on what user has already liked
+  - other user's taste will not be considered
+- demographic filtering
+  - recommend the items based on the certain demography
+- knowledge based recommendation
+  - recommendation based on the user's skill/likings/languages etc.
