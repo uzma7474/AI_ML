@@ -1,7 +1,7 @@
 import cv2
 
 # read the image
-image = cv2.imread('./messi.jpg')
+image = cv2.imread('../messi.jpg')
 
 # detect edges using canny algorithm
 image_edges = cv2.Canny(image, 0, 250)
